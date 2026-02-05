@@ -1,0 +1,533 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "title": "Choose the correct phrasal verb",
+      "questions": [
+        {
+          "sentence": "After losing his job, he managed to _____ quickly and find a new position.",
+          "options": ["bounce back", "fizzle out", "hold off on"],
+          "correct": "bounce back"
+        },
+        {
+          "sentence": "The party started well but began to _____ after midnight.",
+          "options": ["step up", "fizzle out", "chip in"],
+          "correct": "fizzle out"
+        },
+        {
+          "sentence": "Let's _____ making a decision until we have more information.",
+          "options": ["hold off on", "nod off", "settle for"],
+          "correct": "hold off on"
+        },
+        {
+          "sentence": "When the manager left, Sarah had to _____ and take charge.",
+          "options": ["step up", "fall through", "bring up"],
+          "correct": "step up"
+        },
+        {
+          "sentence": "I accidentally _____ during the boring lecture.",
+          "options": ["nodded off", "chipped in", "put up with"],
+          "correct": "nodded off"
+        },
+        {
+          "sentence": "What are you _____ in your room? You've been very quiet.",
+          "options": ["up to", "looking forward to", "running out of"],
+          "correct": "up to"
+        },
+        {
+          "sentence": "Everyone decided to _____ for the birthday gift.",
+          "options": ["chip in", "take up", "put off"],
+          "correct": "chip in"
+        },
+        {
+          "sentence": "Our vacation plans _____ when the hotel cancelled our booking.",
+          "options": ["fell through", "took after", "looked after"],
+          "correct": "fell through"
+        },
+        {
+          "sentence": "I had to _____ a cheaper option since I couldn't afford the original.",
+          "options": ["settle for", "get on with", "fall out with"],
+          "correct": "settle for"
+        },
+        {
+          "sentence": "Don't _____ that topic during dinner; it's too controversial.",
+          "options": ["bring up", "turn up", "find out"],
+          "correct": "bring up"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "fill_blank",
+      "title": "Fill in the blank with the correct phrasal verb",
+      "questions": [
+        {
+          "sentence": "I can't _____ his constant complaining anymore.",
+          "correct": "put up with"
+        },
+        {
+          "sentence": "We're all _____ the weekend trip to the mountains.",
+          "correct": "looking forward to"
+        },
+        {
+          "sentence": "We're _____ coffee, so I need to go to the store.",
+          "correct": "running out of"
+        },
+        {
+          "sentence": "She decided to _____ painting as a new hobby.",
+          "correct": "take up"
+        },
+        {
+          "sentence": "The meeting was _____ until next week due to scheduling conflicts.",
+          "correct": "put off"
+        },
+        {
+          "sentence": "He really _____ his father in terms of personality.",
+          "correct": "takes after"
+        },
+        {
+          "sentence": "Could you _____ my plants while I'm on vacation?",
+          "correct": "look after"
+        },
+        {
+          "sentence": "She doesn't _____ her new colleagues very well.",
+          "correct": "get on with"
+        },
+        {
+          "sentence": "They _____ over money issues and haven't spoken since.",
+          "correct": "fell out with"
+        },
+        {
+          "sentence": "He _____ at the party unexpectedly around 10 PM.",
+          "correct": "turned up"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "title": "Select the best phrasal verb",
+      "questions": [
+        {
+          "sentence": "I need to _____ who broke the window.",
+          "options": ["find out", "call off", "end up"],
+          "correct": "find out"
+        },
+        {
+          "sentence": "They had to _____ the concert due to bad weather.",
+          "options": ["call off", "come up with", "figure out"],
+          "correct": "call off"
+        },
+        {
+          "sentence": "We _____ staying at a different hotel than planned.",
+          "options": ["ended up", "gave up", "looked up to"],
+          "correct": "ended up"
+        },
+        {
+          "sentence": "Can you _____ a solution to this problem?",
+          "options": ["come up with", "think over", "run into"],
+          "correct": "come up with"
+        },
+        {
+          "sentence": "I can't _____ how to use this new software.",
+          "options": ["figure out", "brush up on", "bring about"],
+          "correct": "figure out"
+        },
+        {
+          "sentence": "He decided to _____ smoking for his health.",
+          "options": ["give up", "cut back on", "set aside"],
+          "correct": "give up"
+        },
+        {
+          "sentence": "Children often _____ their teachers and parents.",
+          "options": ["look up to", "look into", "go over"],
+          "correct": "look up to"
+        },
+        {
+          "sentence": "Let me _____ your proposal before making a decision.",
+          "options": ["think over", "take on", "brush up on"],
+          "correct": "think over"
+        },
+        {
+          "sentence": "I _____ my old friend at the grocery store yesterday.",
+          "options": ["ran into", "brought about", "cut down on"],
+          "correct": "ran into"
+        },
+        {
+          "sentence": "I need to _____ my Spanish before the trip.",
+          "options": ["brush up on", "set aside", "look into"],
+          "correct": "brush up on"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "fill_blank",
+      "title": "Complete with the appropriate phrasal verb",
+      "questions": [
+        {
+          "sentence": "The new policy will _____ significant changes in the company.",
+          "correct": "bring about"
+        },
+        {
+          "sentence": "I'm trying to _____ sugar to improve my health.",
+          "correct": "cut back on"
+        },
+        {
+          "sentence": "She _____ some money each month for emergencies.",
+          "correct": "sets aside"
+        },
+        {
+          "sentence": "The police will _____ the complaint thoroughly.",
+          "correct": "look into"
+        },
+        {
+          "sentence": "Let's _____ the contract details one more time.",
+          "correct": "go over"
+        },
+        {
+          "sentence": "The company decided to _____ more employees for the project.",
+          "correct": "take on"
+        },
+        {
+          "sentence": "His hard work _____ the success of the entire team.",
+          "correct": "brought about"
+        },
+        {
+          "sentence": "We need to _____ our expenses this month.",
+          "correct": "cut down on"
+        },
+        {
+          "sentence": "The manager will _____ this issue personally.",
+          "correct": "look into"
+        },
+        {
+          "sentence": "Please _____ the presentation before tomorrow's meeting.",
+          "correct": "go over"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "matching",
+      "title": "Match the phrasal verb with its meaning",
+      "questions": [
+        {
+          "phrasal_verb": "bounce back",
+          "meaning": "recover quickly from failure or difficulty"
+        },
+        {
+          "phrasal_verb": "fizzle out",
+          "meaning": "gradually lose strength or interest until it stops"
+        },
+        {
+          "phrasal_verb": "hold off on",
+          "meaning": "postpone doing something for later"
+        },
+        {
+          "phrasal_verb": "step up",
+          "meaning": "take responsibility or improve effort"
+        },
+        {
+          "phrasal_verb": "nod off",
+          "meaning": "fall asleep unintentionally"
+        },
+        {
+          "phrasal_verb": "chip in",
+          "meaning": "contribute money, time, or effort"
+        },
+        {
+          "phrasal_verb": "fall through",
+          "meaning": "when a plan or agreement fails"
+        },
+        {
+          "phrasal_verb": "settle for",
+          "meaning": "accept something that's not exactly what you wanted"
+        },
+        {
+          "phrasal_verb": "bring up",
+          "meaning": "mention or start a topic"
+        },
+        {
+          "phrasal_verb": "put up with",
+          "meaning": "tolerate someone or something unpleasant"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "multiple_choice",
+      "title": "Choose the correct option",
+      "questions": [
+        {
+          "sentence": "A: 'How do you _____ your new roommate?' B: 'Great! We have a lot in common.'",
+          "options": ["get on with", "fall out with", "look up to"],
+          "correct": "get on with"
+        },
+        {
+          "sentence": "A: 'What happened to your friendship with Tom?' B: 'We _____ over a business deal.'",
+          "options": ["fell out with", "ran into", "came up with"],
+          "correct": "fell out with"
+        },
+        {
+          "sentence": "A: 'The music is too quiet.' B: 'Let me _____ the volume.'",
+          "options": ["turn up", "give up", "take up"],
+          "correct": "turn up"
+        },
+        {
+          "sentence": "A: 'How did you learn about the job opening?' B: 'I _____ about it from a friend.'",
+          "options": ["found out", "figured out", "thought over"],
+          "correct": "found out"
+        },
+        {
+          "sentence": "A: 'Is the picnic still happening?' B: 'No, they had to _____ it because of rain.'",
+          "options": ["call off", "put off", "hold off on"],
+          "correct": "call off"
+        },
+        {
+          "sentence": "A: 'Where did you go after the movie?' B: 'We _____ at a coffee shop.'",
+          "options": ["ended up", "turned up", "came up with"],
+          "correct": "ended up"
+        },
+        {
+          "sentence": "A: 'Any ideas for the project?' B: 'Let me _____ some suggestions.'",
+          "options": ["come up with", "figure out", "think over"],
+          "correct": "come up with"
+        },
+        {
+          "sentence": "A: 'This math problem is confusing.' B: 'Don't worry, we'll _____ it together.'",
+          "options": ["figure out", "find out", "look into"],
+          "correct": "figure out"
+        },
+        {
+          "sentence": "A: 'Are you still smoking?' B: 'No, I _____ last month.'",
+          "options": ["gave up", "cut back on", "put off"],
+          "correct": "gave up"
+        },
+        {
+          "sentence": "A: 'Why do you respect him so much?' B: 'I really _____ him as a mentor.'",
+          "options": ["look up to", "look after", "look into"],
+          "correct": "look up to"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "fill_blank",
+      "title": "Complete the conversations",
+      "questions": [
+        {
+          "sentence": "A: 'Should we make a decision now?' B: 'Let's _____ it _____ until we have more data.'",
+          "correct": "think it over"
+        },
+        {
+          "sentence": "A: 'Guess who I saw today!' B: 'Who?' A: 'I _____ Sarah at the mall.'",
+          "correct": "ran into"
+        },
+        {
+          "sentence": "A: 'My French is rusty.' B: 'You should _____ it before your trip to Paris.'",
+          "correct": "brush up on"
+        },
+        {
+          "sentence": "A: 'What caused the accident?' B: 'Poor weather conditions _____ the crash.'",
+          "correct": "brought about"
+        },
+        {
+          "sentence": "A: 'How can we save money?' B: 'We could _____ our entertainment expenses.'",
+          "correct": "cut back on"
+        },
+        {
+          "sentence": "A: 'How do you afford vacations?' B: 'I _____ money every month for travel.'",
+          "correct": "set aside"
+        },
+        {
+          "sentence": "A: 'What's the police doing about the theft?' B: 'They're _____ the case.'",
+          "correct": "looking into"
+        },
+        {
+          "sentence": "A: 'Are you ready for the presentation?' B: 'Let me _____ my notes one more time.'",
+          "correct": "go over"
+        },
+        {
+          "sentence": "A: 'Is the company hiring?' B: 'Yes, they're _____ new developers.'",
+          "correct": "taking on"
+        },
+        {
+          "sentence": "A: 'How's your son doing?' B: 'He really _____ his grandfather's personality.'",
+          "correct": "takes after"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "true_false",
+      "title": "True or False: Are these phrasal verbs used correctly?",
+      "questions": [
+        {
+          "sentence": "She bounced back from her illness very quickly.",
+          "correct": true
+        },
+        {
+          "sentence": "The party fizzled out because too many people came.",
+          "correct": false,
+          "explanation": "Fizzle out means to gradually lose energy/interest, not because of too many people"
+        },
+        {
+          "sentence": "I need to hold off on buying a car until I save more money.",
+          "correct": true
+        },
+        {
+          "sentence": "He stepped up when the team needed leadership.",
+          "correct": true
+        },
+        {
+          "sentence": "I nodded off during the exciting movie.",
+          "correct": false,
+          "explanation": "You typically nod off during boring activities, not exciting ones"
+        },
+        {
+          "sentence": "What are you up to this weekend?",
+          "correct": true
+        },
+        {
+          "sentence": "Everyone chipped in to clean up after the party.",
+          "correct": true
+        },
+        {
+          "sentence": "Our plans fell through, so we had a great vacation.",
+          "correct": false,
+          "explanation": "If plans fall through, they fail, so you wouldn't have the vacation"
+        },
+        {
+          "sentence": "I had to settle for my first choice.",
+          "correct": false,
+          "explanation": "Settle for means accepting something less than what you wanted"
+        },
+        {
+          "sentence": "Please don't bring up that embarrassing story.",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "scenario",
+      "title": "Choose the best phrasal verb for each situation",
+      "questions": [
+        {
+          "scenario": "Your friend is always late and it annoys you, but you continue the friendship.",
+          "options": ["put up with", "fall out with", "look up to"],
+          "correct": "put up with"
+        },
+        {
+          "scenario": "You're excited about your vacation next month.",
+          "options": ["looking forward to", "holding off on", "running out of"],
+          "correct": "looking forward to"
+        },
+        {
+          "scenario": "There's no milk left in the refrigerator.",
+          "options": ["running out of", "taking up", "putting off"],
+          "correct": "running out of"
+        },
+        {
+          "scenario": "You want to start learning guitar.",
+          "options": ["take up", "give up", "put off"],
+          "correct": "take up"
+        },
+        {
+          "scenario": "You delay your dentist appointment to next week.",
+          "options": ["put off", "call off", "turn up"],
+          "correct": "put off"
+        },
+        {
+          "scenario": "Your daughter has the same smile as your mother.",
+          "options": ["takes after", "looks after", "gets on with"],
+          "correct": "takes after"
+        },
+        {
+          "scenario": "You need someone to watch your dog while you're away.",
+          "options": ["look after", "look up to", "look into"],
+          "correct": "look after"
+        },
+        {
+          "scenario": "You have a good relationship with your coworkers.",
+          "options": ["get on with", "fall out with", "come up with"],
+          "correct": "get on with"
+        },
+        {
+          "scenario": "You and your best friend had a big argument and stopped talking.",
+          "options": ["fell out with", "ran into", "ended up"],
+          "correct": "fell out with"
+        },
+        {
+          "scenario": "Your friend arrived at the party without telling anyone.",
+          "options": ["turned up", "gave up", "found out"],
+          "correct": "turned up"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "mixed_review",
+      "title": "Mixed Review - All Phrasal Verbs",
+      "questions": [
+        {
+          "type": "fill_blank",
+          "sentence": "I need to _____ the truth about what happened.",
+          "correct": "find out"
+        },
+        {
+          "type": "multiple_choice",
+          "sentence": "The concert was _____ due to the singer's illness.",
+          "options": ["called off", "put off", "held off on"],
+          "correct": "called off"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "After getting lost, we _____ at a completely different restaurant.",
+          "correct": "ended up"
+        },
+        {
+          "type": "multiple_choice",
+          "sentence": "She always _____ creative solutions to problems.",
+          "options": ["comes up with", "figures out", "thinks over"],
+          "correct": "comes up with"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "I can't _____ why the computer keeps crashing.",
+          "correct": "figure out"
+        },
+        {
+          "type": "multiple_choice",
+          "sentence": "He _____ coffee completely for his health.",
+          "options": ["gave up", "cut back on", "put off"],
+          "correct": "gave up"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "Young athletes often _____ professional players.",
+          "correct": "look up to"
+        },
+        {
+          "type": "multiple_choice",
+          "sentence": "Let me _____ your offer before I decide.",
+          "options": ["think over", "look into", "go over"],
+          "correct": "think over"
+        },
+        {
+          "type": "fill_blank",
+          "sentence": "I _____ my old teacher at the coffee shop.",
+          "correct": "ran into"
+        },
+        {
+          "type": "multiple_choice",
+          "sentence": "I need to _____ my German before the business trip.",
+          "options": ["brush up on", "look into", "take on"],
+          "correct": "brush up on"
+        }
+      ]
+    }
+  ]
+}

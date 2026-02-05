@@ -1,0 +1,529 @@
+{
+  "meta": {
+    "title": "Verb Tenses & Aspect",
+    "description": "Master B2 level verb tenses with accuracy and flexibility",
+    "level": "B2"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "title": "Present Simple vs Present Continuous",
+      "instruction": "Choose the correct tense for each sentence.",
+      "questions": [
+        {
+          "question": "I ____ what you mean. This doesn't make sense.",
+          "options": ["don't understand", "am not understanding", "not understand"],
+          "answer": "don't understand"
+        },
+        {
+          "question": "More and more people ____ online these days.",
+          "options": ["shop", "are shopping", "shops"],
+          "answer": "are shopping"
+        },
+        {
+          "question": "The train ____ at 6:30 tomorrow morning.",
+          "options": ["leaves", "is leaving", "will leave"],
+          "answer": "leaves"
+        },
+        {
+          "question": "She ____ three languages fluently.",
+          "options": ["speaks", "is speaking", "speak"],
+          "answer": "speaks"
+        },
+        {
+          "question": "Why ____ my phone? Give it back!",
+          "options": ["do you use", "are you using", "you use"],
+          "answer": "are you using"
+        },
+        {
+          "question": "I ____ this book is absolutely brilliant.",
+          "options": ["think", "am thinking", "thinks"],
+          "answer": "think"
+        },
+        {
+          "question": "The company ____ a new marketing strategy this quarter.",
+          "options": ["tests", "is testing", "test"],
+          "answer": "is testing"
+        },
+        {
+          "question": "Water ____ at 100 degrees Celsius.",
+          "options": ["boils", "is boiling", "boil"],
+          "answer": "boils"
+        },
+        {
+          "question": "I ____ about changing my career path.",
+          "options": ["think", "am thinking", "thinks"],
+          "answer": "am thinking"
+        },
+        {
+          "question": "The film ____ at 8 PM according to the schedule.",
+          "options": ["starts", "is starting", "start"],
+          "answer": "starts"
+        },
+        {
+          "question": "He ____ very selfish lately.",
+          "options": ["is", "is being", "be"],
+          "answer": "is being"
+        },
+        {
+          "question": "This soup ____ delicious!",
+          "options": ["tastes", "is tasting", "taste"],
+          "answer": "tastes"
+        },
+        {
+          "question": "Scientists ____ that climate change is accelerating.",
+          "options": ["believe", "are believing", "believes"],
+          "answer": "believe"
+        },
+        {
+          "question": "Fewer students ____ to university due to high costs.",
+          "options": ["go", "are going", "goes"],
+          "answer": "are going"
+        },
+        {
+          "question": "I ____ you're right about this situation.",
+          "options": ["suppose", "am supposing", "supposes"],
+          "answer": "suppose"
+        },
+        {
+          "question": "The chef ____ the sauce to check the seasoning.",
+          "options": ["tastes", "is tasting", "taste"],
+          "answer": "is tasting"
+        },
+        {
+          "question": "My laptop ____ to me. It's a company device.",
+          "options": ["doesn't belong", "isn't belonging", "not belong"],
+          "answer": "doesn't belong"
+        },
+        {
+          "question": "Unemployment ____ in many European countries.",
+          "options": ["rises", "is rising", "rise"],
+          "answer": "is rising"
+        },
+        {
+          "question": "I ____ we should leave now to avoid traffic.",
+          "options": ["think", "am thinking", "thinks"],
+          "answer": "think"
+        },
+        {
+          "question": "The museum ____ at 9 AM every day except Monday.",
+          "options": ["opens", "is opening", "open"],
+          "answer": "opens"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "title": "Past Simple vs Past Continuous",
+      "instruction": "Select the correct past tense form.",
+      "questions": [
+        {
+          "question": "I ____ TV when the phone rang.",
+          "options": ["watched", "was watching", "am watching"],
+          "answer": "was watching"
+        },
+        {
+          "question": "While she ____ dinner, the doorbell rang.",
+          "options": ["cooked", "was cooking", "cooks"],
+          "answer": "was cooking"
+        },
+        {
+          "question": "They ____ to Spain last summer.",
+          "options": ["went", "were going", "go"],
+          "answer": "went"
+        },
+        {
+          "question": "What ____ when I called you yesterday?",
+          "options": ["did you do", "were you doing", "you did"],
+          "answer": "were you doing"
+        },
+        {
+          "question": "He ____ his leg while he was playing football.",
+          "options": ["broke", "was breaking", "breaks"],
+          "answer": "broke"
+        },
+        {
+          "question": "I ____ my keys while I was jogging in the park.",
+          "options": ["lost", "was losing", "lose"],
+          "answer": "lost"
+        },
+        {
+          "question": "The sun ____ when we left the house.",
+          "options": ["shone", "was shining", "shines"],
+          "answer": "was shining"
+        },
+        {
+          "question": "She ____ three cups of coffee this morning.",
+          "options": ["drank", "was drinking", "drinks"],
+          "answer": "drank"
+        },
+        {
+          "question": "While I ____ for the bus, I saw an old friend.",
+          "options": ["waited", "was waiting", "wait"],
+          "answer": "was waiting"
+        },
+        {
+          "question": "They ____ when the teacher entered the classroom.",
+          "options": ["talked", "were talking", "talk"],
+          "answer": "were talking"
+        },
+        {
+          "question": "I ____ the news and immediately called my parents.",
+          "options": ["heard", "was hearing", "hear"],
+          "answer": "heard"
+        },
+        {
+          "question": "At 8 PM last night, we ____ dinner at a restaurant.",
+          "options": ["had", "were having", "have"],
+          "answer": "were having"
+        },
+        {
+          "question": "The accident ____ while they were driving to work.",
+          "options": ["happened", "was happening", "happens"],
+          "answer": "happened"
+        },
+        {
+          "question": "I ____ a shower when the electricity went out.",
+          "options": ["took", "was taking", "take"],
+          "answer": "was taking"
+        },
+        {
+          "question": "She ____ her homework and went to bed.",
+          "options": ["finished", "was finishing", "finishes"],
+          "answer": "finished"
+        },
+        {
+          "question": "While it ____, we decided to stay indoors.",
+          "options": ["rained", "was raining", "rains"],
+          "answer": "was raining"
+        },
+        {
+          "question": "He ____ the answer immediately.",
+          "options": ["knew", "was knowing", "knows"],
+          "answer": "knew"
+        },
+        {
+          "question": "The children ____ in the garden all afternoon.",
+          "options": ["played", "were playing", "play"],
+          "answer": "were playing"
+        },
+        {
+          "question": "I ____ my wallet and reported it to the police.",
+          "options": ["lost", "was losing", "lose"],
+          "answer": "lost"
+        },
+        {
+          "question": "What ____ at this time yesterday?",
+          "options": ["did you do", "were you doing", "you did"],
+          "answer": "were you doing"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "title": "Present Perfect Simple vs Past Simple",
+      "instruction": "Choose between Present Perfect and Past Simple.",
+      "questions": [
+        {
+          "question": "I ____ to Paris three times.",
+          "options": ["have been", "was", "went"],
+          "answer": "have been"
+        },
+        {
+          "question": "She ____ her keys yesterday.",
+          "options": ["has lost", "lost", "loses"],
+          "answer": "lost"
+        },
+        {
+          "question": "We ____ each other since 2010.",
+          "options": ["have known", "knew", "know"],
+          "answer": "have known"
+        },
+        {
+          "question": "He ____ his homework yet.",
+          "options": ["hasn't finished", "didn't finish", "doesn't finish"],
+          "answer": "hasn't finished"
+        },
+        {
+          "question": "They ____ married last year.",
+          "options": ["have got", "got", "get"],
+          "answer": "got"
+        },
+        {
+          "question": "I ____ never ____ sushi before.",
+          "options": ["have / eaten", "did / eat", "do / eat"],
+          "answer": "have / eaten"
+        },
+        {
+          "question": "____ you ever ____ to Japan?",
+          "options": ["Have / been", "Did / go", "Do / go"],
+          "answer": "Have / been"
+        },
+        {
+          "question": "She ____ three emails this morning.",
+          "options": ["has sent", "sent", "sends"],
+          "answer": "has sent"
+        },
+        {
+          "question": "I ____ him at the party last night.",
+          "options": ["have seen", "saw", "see"],
+          "answer": "saw"
+        },
+        {
+          "question": "We ____ in this house for ten years.",
+          "options": ["have lived", "lived", "live"],
+          "answer": "have lived"
+        },
+        {
+          "question": "He ____ just ____ his new job.",
+          "options": ["has / started", "did / start", "does / start"],
+          "answer": "has / started"
+        },
+        {
+          "question": "When ____ you ____ your degree?",
+          "options": ["have / finished", "did / finish", "do / finish"],
+          "answer": "did / finish"
+        },
+        {
+          "question": "I ____ already ____ that film.",
+          "options": ["have / seen", "did / see", "do / see"],
+          "answer": "have / seen"
+        },
+        {
+          "question": "She ____ to the gym three times this week.",
+          "options": ["has been", "was", "went"],
+          "answer": "has been"
+        },
+        {
+          "question": "They ____ their house in 2015.",
+          "options": ["have bought", "bought", "buy"],
+          "answer": "bought"
+        },
+        {
+          "question": "I ____ my phone. Can you help me find it?",
+          "options": ["have lost", "lost", "lose"],
+          "answer": "have lost"
+        },
+        {
+          "question": "We ____ to the beach last weekend.",
+          "options": ["have gone", "went", "go"],
+          "answer": "went"
+        },
+        {
+          "question": "He ____ never ____ such a beautiful sunset.",
+          "options": ["has / seen", "did / see", "does / see"],
+          "answer": "has / seen"
+        },
+        {
+          "question": "How long ____ you ____ English?",
+          "options": ["have / studied", "did / study", "do / study"],
+          "answer": "have / studied"
+        },
+        {
+          "question": "I ____ my grandparents last month.",
+          "options": ["have visited", "visited", "visit"],
+          "answer": "visited"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "fill_blank",
+      "title": "Past Perfect Simple",
+      "instruction": "Complete with the correct form of Past Perfect.",
+      "questions": [
+        {
+          "question": "By the time we arrived, the film ____ (already/start).",
+          "answer": "had already started"
+        },
+        {
+          "question": "She was tired because she ____ (work) all day.",
+          "answer": "had worked"
+        },
+        {
+          "question": "They ____ (never/see) snow before they moved to Canada.",
+          "answer": "had never seen"
+        },
+        {
+          "question": "I ____ (finish) my homework before dinner.",
+          "answer": "had finished"
+        },
+        {
+          "question": "He realized he ____ (forget) his wallet at home.",
+          "answer": "had forgotten"
+        },
+        {
+          "question": "We ____ (not/meet) before that conference.",
+          "answer": "had not met"
+        },
+        {
+          "question": "She ____ (live) in Paris before she moved to London.",
+          "answer": "had lived"
+        },
+        {
+          "question": "By 2010, they ____ (be) married for 20 years.",
+          "answer": "had been"
+        },
+        {
+          "question": "I was angry because he ____ (lie) to me.",
+          "answer": "had lied"
+        },
+        {
+          "question": "The train ____ (leave) by the time we got to the station.",
+          "answer": "had left"
+        },
+        {
+          "question": "She ____ (study) French before she went to France.",
+          "answer": "had studied"
+        },
+        {
+          "question": "They were hungry because they ____ (not/eat) all day.",
+          "answer": "had not eaten"
+        },
+        {
+          "question": "I ____ (read) the book before I saw the movie.",
+          "answer": "had read"
+        },
+        {
+          "question": "He ____ (already/leave) when I called.",
+          "answer": "had already left"
+        },
+        {
+          "question": "We ____ (hear) the news before you told us.",
+          "answer": "had heard"
+        },
+        {
+          "question": "She ____ (never/fly) before that trip.",
+          "answer": "had never flown"
+        },
+        {
+          "question": "By the age of 25, he ____ (visit) 30 countries.",
+          "answer": "had visited"
+        },
+        {
+          "question": "They ____ (know) each other for years before they got married.",
+          "answer": "had known"
+        },
+        {
+          "question": "I ____ (lose) my keys, so I couldn't get in.",
+          "answer": "had lost"
+        },
+        {
+          "question": "She was upset because she ____ (fail) the exam.",
+          "answer": "had failed"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "title": "Future Forms",
+      "instruction": "Choose the most appropriate future form.",
+      "questions": [
+        {
+          "question": "I ____ you tomorrow at 3 PM.",
+          "options": ["will call", "am calling", "call"],
+          "answer": "will call"
+        },
+        {
+          "question": "Look at those clouds! It ____ rain.",
+          "options": ["will", "is going to", "rains"],
+          "answer": "is going to"
+        },
+        {
+          "question": "We ____ dinner with friends tonight.",
+          "options": ["will have", "are having", "have"],
+          "answer": "are having"
+        },
+        {
+          "question": "I think she ____ the competition.",
+          "options": ["will win", "is winning", "wins"],
+          "answer": "will win"
+        },
+        {
+          "question": "They ____ to buy a new house next year.",
+          "options": ["will", "are going", "go"],
+          "answer": "are going"
+        },
+        {
+          "question": "This time tomorrow, I ____ on a beach.",
+          "options": ["will lie", "will be lying", "am lying"],
+          "answer": "will be lying"
+        },
+        {
+          "question": "Don't worry, I ____ you with your homework.",
+          "options": ["will help", "am helping", "help"],
+          "answer": "will help"
+        },
+        {
+          "question": "She ____ the dentist at 10 AM tomorrow.",
+          "options": ["will see", "is seeing", "sees"],
+          "answer": "is seeing"
+        },
+        {
+          "question": "I'm sure he ____ the test. He studied hard.",
+          "options": ["will pass", "is passing", "passes"],
+          "answer": "will pass"
+        },
+        {
+          "question": "We ____ to Paris for our honeymoon.",
+          "options": ["will go", "are going", "go"],
+          "answer": "are going"
+        },
+        {
+          "question": "By next year, I ____ my degree.",
+          "options": ["will finish", "will have finished", "am finishing"],
+          "answer": "will have finished"
+        },
+        {
+          "question": "Watch out! You ____ fall!",
+          "options": ["will", "are going to", "fall"],
+          "answer": "are going to"
+        },
+        {
+          "question": "The conference ____ at 9 AM sharp.",
+          "options": ["will start", "starts", "is starting"],
+          "answer": "starts"
+        },
+        {
+          "question": "I ____ 30 next month.",
+          "options": ["will be", "am being", "am"],
+          "answer": "will be"
+        },
+        {
+          "question": "They ____ their new office next week.",
+          "options": ["will open", "are opening", "open"],
+          "answer": "are opening"
+        },
+        {
+          "question": "I promise I ____ late again.",
+          "options": ["won't be", "am not being", "am not"],
+          "answer": "won't be"
+        },
+        {
+          "question": "At 8 PM tonight, we ____ the match.",
+          "options": ["will watch", "will be watching", "watch"],
+          "answer": "will be watching"
+        },
+        {
+          "question": "The train ____ at 6:30 tomorrow morning.",
+          "options": ["will leave", "leaves", "is leaving"],
+          "answer": "leaves"
+        },
+        {
+          "question": "I ____ my parents this weekend.",
+          "options": ["will visit", "am visiting", "visit"],
+          "answer": "am visiting"
+        },
+        {
+          "question": "By 2030, scientists ____ a cure for cancer.",
+          "options": ["will find", "will have found", "find"],
+          "answer": "will have found"
+        }
+      ]
+    }
+  ]
+}

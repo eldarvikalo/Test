@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "title": "Conditionals & Wishes",
+    "description": "Master all conditional forms and expressing wishes and regrets",
+    "level": "B2"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "title": "Zero & First Conditional",
+      "instruction": "Choose the correct conditional form.",
+      "questions": [
+        {
+          "question": "If you ____ ice, it melts.",
+          "options": ["heat", "will heat", "heated"],
+          "answer": "heat"
+        },
+        {
+          "question": "If it ____ tomorrow, we'll stay at home.",
+          "options": ["rains", "will rain", "rained"],
+          "answer": "rains"
+        },
+        {
+          "question": "Water ____ if you heat it to 100°C.",
+          "options": ["boils", "will boil", "boiled"],
+          "answer": "boils"
+        },
+        {
+          "question": "If she ____ hard, she'll pass the exam.",
+          "options": ["studies", "will study", "studied"],
+          "answer": "studies"
+        },
+        {
+          "question": "If you ____ salt in water, it dissolves.",
+          "options": ["put", "will put", "puts"],
+          "answer": "put"
+        },
+        {
+          "question": "I ____ you if I have time.",
+          "options": ["help", "will help", "helped"],
+          "answer": "will help"
+        },
+        {
+          "question": "If you ____ plants, they die.",
+          "options": ["don't water", "won't water", "didn't water"],
+          "answer": "don't water"
+        },
+        {
+          "question": "She'll be angry if you ____ late again.",
+          "options": ["are", "will be", "were"],
+          "answer": "are"
+        },
+        {
+          "question": "If you ____ the button, the machine starts.",
+          "options": ["press", "will press", "pressed"],
+          "answer": "press"
+        },
+        {
+          "question": "We ____ the beach if the weather is nice.",
+          "options": ["visit", "will visit", "visited"],
+          "answer": "will visit"
+        },
+        {
+          "question": "If you ____ exercise, you feel better.",
+          "options": ["do", "will do", "did"],
+          "answer": "do"
+        },
+        {
+          "question": "They'll miss the train if they ____ now.",
+          "options": ["don't leave", "won't leave", "didn't leave"],
+          "answer": "don't leave"
+        },
+        {
+          "question": "If you ____ metal, it expands.",
+          "options": ["heat", "will heat", "heated"],
+          "answer": "heat"
+        },
+        {
+          "question": "I'll call you if I ____ any news.",
+          "options": ["hear", "will hear", "heard"],
+          "answer": "hear"
+        },
+        {
+          "question": "If you ____ too much coffee, you can't sleep.",
+          "options": ["drink", "will drink", "drank"],
+          "answer": "drink"
+        },
+        {
+          "question": "She ____ upset if you don't invite her.",
+          "options": ["is", "will be", "was"],
+          "answer": "will be"
+        },
+        {
+          "question": "If you ____ the rules, you get punished.",
+          "options": ["break", "will break", "broke"],
+          "answer": "break"
+        },
+        {
+          "question": "We'll go shopping if we ____ time.",
+          "options": ["have", "will have", "had"],
+          "answer": "have"
+        },
+        {
+          "question": "If you ____ sugar to tea, it tastes sweet.",
+          "options": ["add", "will add", "added"],
+          "answer": "add"
+        },
+        {
+          "question": "He'll help you if you ____ him nicely.",
+          "options": ["ask", "will ask", "asked"],
+          "answer": "ask"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "title": "Second Conditional",
+      "instruction": "Complete with the correct second conditional form.",
+      "questions": [
+        {
+          "question": "If I ____ rich, I would travel the world.",
+          "options": ["was", "were", "am"],
+          "answer": "were"
+        },
+        {
+          "question": "She ____ happier if she had more free time.",
+          "options": ["would be", "will be", "is"],
+          "answer": "would be"
+        },
+        {
+          "question": "If they ____ harder, they would succeed.",
+          "options": ["worked", "work", "will work"],
+          "answer": "worked"
+        },
+        {
+          "question": "I would buy a new car if I ____ enough money.",
+          "options": ["had", "have", "will have"],
+          "answer": "had"
+        },
+        {
+          "question": "If he ____ the truth, he would tell you.",
+          "options": ["knew", "knows", "will know"],
+          "answer": "knew"
+        },
+        {
+          "question": "We ____ to the party if we were invited.",
+          "options": ["would go", "will go", "go"],
+          "answer": "would go"
+        },
+        {
+          "question": "If I ____ you, I would apologize.",
+          "options": ["was", "were", "am"],
+          "answer": "were"
+        },
+        {
+          "question": "She would help you if she ____ how.",
+          "options": ["knew", "knows", "will know"],
+          "answer": "knew"
+        },
+        {
+          "question": "If it ____ so expensive, I would buy it.",
+          "options": ["wasn't", "weren't", "isn't"],
+          "answer": "weren't"
+        },
+        {
+          "question": "They ____ more if they enjoyed their job.",
+          "options": ["would work", "will work", "work"],
+          "answer": "would work"
+        },
+        {
+          "question": "If we ____ a bigger house, we could have a dog.",
+          "options": ["had", "have", "will have"],
+          "answer": "had"
+        },
+        {
+          "question": "I ____ that if I were you.",
+          "options": ["wouldn't do", "won't do", "don't do"],
+          "answer": "wouldn't do"
+        },
+        {
+          "question": "If she ____ more confident, she would apply for the job.",
+          "options": ["was", "were", "is"],
+          "answer": "were"
+        },
+        {
+          "question": "He would travel more if he ____ afraid of flying.",
+          "options": ["wasn't", "weren't", "isn't"],
+          "answer": "weren't"
+        },
+        {
+          "question": "If they ____ the answer, they would tell us.",
+          "options": ["knew", "know", "will know"],
+          "answer": "knew"
+        },
+        {
+          "question": "We ____ healthier if we exercised regularly.",
+          "options": ["would be", "will be", "are"],
+          "answer": "would be"
+        },
+        {
+          "question": "If I ____ more time, I would learn a new language.",
+          "options": ["had", "have", "will have"],
+          "answer": "had"
+        },
+        {
+          "question": "She ____ you if she had your number.",
+          "options": ["would call", "will call", "calls"],
+          "answer": "would call"
+        },
+        {
+          "question": "If he ____ harder, he would get better grades.",
+          "options": ["studied", "studies", "will study"],
+          "answer": "studied"
+        },
+        {
+          "question": "I would be surprised if they ____.",
+          "options": ["won", "win", "will win"],
+          "answer": "won"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "title": "Third Conditional",
+      "instruction": "Choose the correct third conditional form.",
+      "questions": [
+        {
+          "question": "If I ____ harder, I would have passed the exam.",
+          "options": ["had studied", "studied", "have studied"],
+          "answer": "had studied"
+        },
+        {
+          "question": "She ____ the job if she had applied.",
+          "options": ["would have got", "would get", "will get"],
+          "answer": "would have got"
+        },
+        {
+          "question": "If they ____ earlier, they wouldn't have missed the train.",
+          "options": ["had left", "left", "have left"],
+          "answer": "had left"
+        },
+        {
+          "question": "I would have called you if I ____ your number.",
+          "options": ["had had", "had", "have"],
+          "answer": "had had"
+        },
+        {
+          "question": "If he ____ the truth, he wouldn't be in trouble now.",
+          "options": ["had told", "told", "has told"],
+          "answer": "had told"
+        },
+        {
+          "question": "We ____ the concert if we had bought tickets.",
+          "options": ["would have seen", "would see", "will see"],
+          "answer": "would have seen"
+        },
+        {
+          "question": "If she ____ more careful, she wouldn't have had the accident.",
+          "options": ["had been", "was", "has been"],
+          "answer": "had been"
+        },
+        {
+          "question": "They would have won if they ____.",
+          "options": ["had tried", "tried", "have tried"],
+          "answer": "had tried"
+        },
+        {
+          "question": "If I ____ about the meeting, I would have attended.",
+          "options": ["had known", "knew", "have known"],
+          "answer": "had known"
+        },
+        {
+          "question": "She ____ happier if she had taken the job.",
+          "options": ["would have been", "would be", "will be"],
+          "answer": "would have been"
+        },
+        {
+          "question": "If we ____ the map, we wouldn't have got lost.",
+          "options": ["had brought", "brought", "have brought"],
+          "answer": "had brought"
+        },
+        {
+          "question": "He would have helped if you ____.",
+          "options": ["had asked", "asked", "have asked"],
+          "answer": "had asked"
+        },
+        {
+          "question": "If they ____ the warning, they would have been safe.",
+          "options": ["had heeded", "heeded", "have heeded"],
+          "answer": "had heeded"
+        },
+        {
+          "question": "I ____ that if I had known the consequences.",
+          "options": ["wouldn't have done", "wouldn't do", "won't do"],
+          "answer": "wouldn't have done"
+        },
+        {
+          "question": "If she ____ harder, she would have succeeded.",
+          "options": ["had worked", "worked", "has worked"],
+          "answer": "had worked"
+        },
+        {
+          "question": "We would have arrived on time if the traffic ____ so bad.",
+          "options": ["hadn't been", "wasn't", "isn't"],
+          "answer": "hadn't been"
+        },
+        {
+          "question": "If he ____ more carefully, he wouldn't have made mistakes.",
+          "options": ["had read", "read", "has read"],
+          "answer": "had read"
+        },
+        {
+          "question": "They ____ the house if the price had been lower.",
+          "options": ["would have bought", "would buy", "will buy"],
+          "answer": "would have bought"
+        },
+        {
+          "question": "If I ____ you were coming, I would have prepared dinner.",
+          "options": ["had known", "knew", "have known"],
+          "answer": "had known"
+        },
+        {
+          "question": "She would have been angry if she ____.",
+          "options": ["had found out", "found out", "has found out"],
+          "answer": "had found out"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "title": "Mixed Conditionals",
+      "instruction": "Choose the correct mixed conditional form.",
+      "questions": [
+        {
+          "question": "If I had studied medicine, I ____ a doctor now.",
+          "options": ["would be", "would have been", "will be"],
+          "answer": "would be"
+        },
+        {
+          "question": "If she ____ more organized, she wouldn't have missed the deadline.",
+          "options": ["was", "were", "had been"],
+          "answer": "were"
+        },
+        {
+          "question": "I ____ tired now if I had slept well last night.",
+          "options": ["wouldn't be", "wouldn't have been", "won't be"],
+          "answer": "wouldn't be"
+        },
+        {
+          "question": "If he had taken the job, he ____ in London now.",
+          "options": ["would be living", "would have lived", "will live"],
+          "answer": "would be living"
+        },
+        {
+          "question": "If I ____ afraid of heights, I would have gone skydiving.",
+          "options": ["wasn't", "weren't", "hadn't been"],
+          "answer": "weren't"
+        },
+        {
+          "question": "She ____ so stressed now if she had finished the project earlier.",
+          "options": ["wouldn't be", "wouldn't have been", "won't be"],
+          "answer": "wouldn't be"
+        },
+        {
+          "question": "If they had bought the house, they ____ there now.",
+          "options": ["would be living", "would have lived", "will live"],
+          "answer": "would be living"
+        },
+        {
+          "question": "I would have told you if I ____ your number.",
+          "options": ["had", "have", "had had"],
+          "answer": "had"
+        },
+        {
+          "question": "If she ____ more careful, she wouldn't be in this situation.",
+          "options": ["was", "were", "had been"],
+          "answer": "had been"
+        },
+        {
+          "question": "He ____ rich now if he had invested in that company.",
+          "options": ["would be", "would have been", "will be"],
+          "answer": "would be"
+        },
+        {
+          "question": "If I had listened to your advice, I ____ in trouble now.",
+          "options": ["wouldn't be", "wouldn't have been", "won't be"],
+          "answer": "wouldn't be"
+        },
+        {
+          "question": "If they ____ more ambitious, they would have started their own business.",
+          "options": ["was", "were", "had been"],
+          "answer": "were"
+        },
+        {
+          "question": "She would know him if she ____ to the party.",
+          "options": ["had gone", "went", "has gone"],
+          "answer": "had gone"
+        },
+        {
+          "question": "If he had saved money, he ____ financial problems now.",
+          "options": ["wouldn't have", "wouldn't have had", "won't have"],
+          "answer": "wouldn't have"
+        },
+        {
+          "question": "I ____ here now if I had accepted the job offer.",
+          "options": ["wouldn't be", "wouldn't have been", "won't be"],
+          "answer": "wouldn't be"
+        },
+        {
+          "question": "If she ____ more confident, she would have asked for a promotion.",
+          "options": ["was", "were", "had been"],
+          "answer": "were"
+        },
+        {
+          "question": "We ____ friends now if we had met earlier.",
+          "options": ["would be", "would have been", "will be"],
+          "answer": "would be"
+        },
+        {
+          "question": "If I had known you ____ vegetarian, I wouldn't have cooked meat.",
+          "options": ["were", "are", "had been"],
+          "answer": "were"
+        },
+        {
+          "question": "He would understand now if he ____ to the explanation.",
+          "options": ["had listened", "listened", "has listened"],
+          "answer": "had listened"
+        },
+        {
+          "question": "If they ____ more patient, they wouldn't have made that mistake.",
+          "options": ["was", "were", "had been"],
+          "answer": "had been"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "title": "Wishes & Regrets",
+      "instruction": "Choose the correct form for wishes and regrets.",
+      "questions": [
+        {
+          "question": "I wish I ____ speak French fluently.",
+          "options": ["could", "can", "will"],
+          "answer": "could"
+        },
+        {
+          "question": "If only I ____ studied harder for the exam!",
+          "options": ["had", "have", "has"],
+          "answer": "had"
+        },
+        {
+          "question": "She wishes she ____ taller.",
+          "options": ["was", "were", "is"],
+          "answer": "were"
+        },
+        {
+          "question": "I wish you ____ stop making that noise!",
+          "options": ["would", "will", "can"],
+          "answer": "would"
+        },
+        {
+          "question": "If only I ____ more money!",
+          "options": ["had", "have", "has"],
+          "answer": "had"
+        },
+        {
+          "question": "He wishes he ____ taken that job offer.",
+          "options": ["had", "has", "have"],
+          "answer": "had"
+        },
+        {
+          "question": "I wish it ____ raining.",
+          "options": ["wasn't", "weren't", "isn't"],
+          "answer": "weren't"
+        },
+        {
+          "question": "She wishes she ____ play the piano.",
+          "options": ["could", "can", "will"],
+          "answer": "could"
+        },
+        {
+          "question": "If only I ____ listened to your advice!",
+          "options": ["had", "have", "has"],
+          "answer": "had"
+        },
+        {
+          "question": "I wish I ____ have to work tomorrow.",
+          "options": ["didn't", "don't", "won't"],
+          "answer": "didn't"
+        },
+        {
+          "question": "He wishes he ____ younger.",
+          "options": ["was", "were", "is"],
+          "answer": "were"
+        },
+        {
+          "question": "I wish you ____ be quiet!",
+          "options": ["would", "will", "can"],
+          "answer": "would"
+        },
+        {
+          "question": "If only we ____ more time!",
+          "options": ["had", "have", "has"],
+          "answer": "had"
+        },
+        {
+          "question": "She wishes she ____ bought that dress.",
+          "options": ["had", "has", "have"],
+          "answer": "had"
+        },
+        {
+          "question": "I wish I ____ live by the beach.",
+          "options": ["could", "can", "will"],
+          "answer": "could"
+        },
+        {
+          "question": "They wish they ____ gone to university.",
+          "options": ["had", "have", "has"],
+          "answer": "had"
+        },
+        {
+          "question": "I wish he ____ stop complaining!",
+          "options": ["would", "will", "can"],
+          "answer": "would"
+        },
+        {
+          "question": "If only I ____ so tired!",
+          "options": ["wasn't", "weren't", "isn't"],
+          "answer": "weren't"
+        },
+        {
+          "question": "She wishes she ____ drive.",
+          "options": ["could", "can", "will"],
+          "answer": "could"
+        },
+        {
+          "question": "I wish I ____ said that. I'm sorry.",
+          "options": ["hadn't", "haven't", "don't"],
+          "answer": "hadn't"
+        }
+      ]
+    }
+  ]
+}

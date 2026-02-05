@@ -1,0 +1,549 @@
+{
+  "meta": {
+    "title": "Modals & Semi-Modals",
+    "description": "Master modal verbs for ability, obligation, advice, and deduction",
+    "level": "B2"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "type": "multiple_choice",
+      "title": "Ability & Possibility",
+      "instruction": "Choose the correct modal verb.",
+      "questions": [
+        {
+          "question": "She ____ speak five languages fluently.",
+          "options": ["can", "could", "may"],
+          "answer": "can"
+        },
+        {
+          "question": "I ____ swim when I was five years old.",
+          "options": ["can", "could", "may"],
+          "answer": "could"
+        },
+        {
+          "question": "He ____ be at home, but I'm not sure.",
+          "options": ["can", "might", "must"],
+          "answer": "might"
+        },
+        {
+          "question": "After years of practice, she ____ play the piano beautifully.",
+          "options": ["was able to", "could", "can"],
+          "answer": "was able to"
+        },
+        {
+          "question": "It ____ rain later, so take an umbrella.",
+          "options": ["can", "may", "must"],
+          "answer": "may"
+        },
+        {
+          "question": "I ____ finish the project by tomorrow.",
+          "options": ["can't", "couldn't", "may not"],
+          "answer": "can't"
+        },
+        {
+          "question": "She ____ to attend the meeting yesterday.",
+          "options": ["wasn't able", "couldn't", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ be right, but I still disagree.",
+          "options": ["can", "could", "must"],
+          "answer": "could"
+        },
+        {
+          "question": "He ____ solve the problem after thinking about it.",
+          "options": ["could", "was able to", "can"],
+          "answer": "was able to"
+        },
+        {
+          "question": "This ____ be the right address. Let me check.",
+          "options": ["might", "must", "can"],
+          "answer": "might"
+        },
+        {
+          "question": "I ____ see you tomorrow if I finish work early.",
+          "options": ["can", "might", "must"],
+          "answer": "might"
+        },
+        {
+          "question": "She ____ drive when she was 16.",
+          "options": ["can", "could", "may"],
+          "answer": "could"
+        },
+        {
+          "question": "They ____ be on vacation. The office is closed.",
+          "options": ["might", "can", "should"],
+          "answer": "might"
+        },
+        {
+          "question": "I ____ speak German, but not very well.",
+          "options": ["can", "could", "may"],
+          "answer": "can"
+        },
+        {
+          "question": "He ____ escape from the burning building.",
+          "options": ["could", "was able to", "can"],
+          "answer": "was able to"
+        },
+        {
+          "question": "It ____ be true, but it sounds unlikely.",
+          "options": ["could", "must", "should"],
+          "answer": "could"
+        },
+        {
+          "question": "I ____ to reach her on the phone yesterday.",
+          "options": ["wasn't able", "couldn't", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ borrow my car if you need it.",
+          "options": ["can", "could", "may"],
+          "answer": "can"
+        },
+        {
+          "question": "She ____ be at the library. She often studies there.",
+          "options": ["might", "can", "should"],
+          "answer": "might"
+        },
+        {
+          "question": "I ____ run faster when I was younger.",
+          "options": ["can", "could", "may"],
+          "answer": "could"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice",
+      "title": "Obligation & Permission",
+      "instruction": "Select the appropriate modal for obligation or permission.",
+      "questions": [
+        {
+          "question": "You ____ wear a seatbelt. It's the law.",
+          "options": ["must", "have to", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ smoke in here. It's forbidden.",
+          "options": ["mustn't", "don't have to", "shouldn't"],
+          "answer": "mustn't"
+        },
+        {
+          "question": "I ____ go to work tomorrow. It's a holiday.",
+          "options": ["mustn't", "don't have to", "can't"],
+          "answer": "don't have to"
+        },
+        {
+          "question": "Students ____ use their phones during the exam.",
+          "options": ["mustn't", "don't have to", "shouldn't"],
+          "answer": "mustn't"
+        },
+        {
+          "question": "She ____ work late every day. Her boss is very demanding.",
+          "options": ["must", "has to", "should"],
+          "answer": "has to"
+        },
+        {
+          "question": "You ____ pay for the tickets. They're free.",
+          "options": ["mustn't", "don't have to", "can't"],
+          "answer": "don't have to"
+        },
+        {
+          "question": "We ____ be quiet in the library.",
+          "options": ["must", "have to", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ park here. It's a no-parking zone.",
+          "options": ["mustn't", "don't have to", "shouldn't"],
+          "answer": "mustn't"
+        },
+        {
+          "question": "I ____ wear a uniform at my new job.",
+          "options": ["must", "have to", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ bring anything to the party. We have everything.",
+          "options": ["mustn't", "don't have to", "can't"],
+          "answer": "don't have to"
+        },
+        {
+          "question": "Children ____ to use the internet safely.",
+          "options": ["are allowed", "must", "have"],
+          "answer": "are allowed"
+        },
+        {
+          "question": "You ____ tell anyone about this. It's confidential.",
+          "options": ["mustn't", "don't have to", "shouldn't"],
+          "answer": "mustn't"
+        },
+        {
+          "question": "I ____ finish this report by Friday.",
+          "options": ["must", "have to", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ come if you don't want to.",
+          "options": ["mustn't", "don't have to", "can't"],
+          "answer": "don't have to"
+        },
+        {
+          "question": "We ____ to bring our own equipment.",
+          "options": ["are allowed", "have", "must"],
+          "answer": "have"
+        },
+        {
+          "question": "You ____ touch that! It's dangerous.",
+          "options": ["mustn't", "don't have to", "shouldn't"],
+          "answer": "mustn't"
+        },
+        {
+          "question": "She ____ take the exam again. She passed.",
+          "options": ["mustn't", "doesn't have to", "can't"],
+          "answer": "doesn't have to"
+        },
+        {
+          "question": "Employees ____ to work from home twice a week.",
+          "options": ["are allowed", "must", "have"],
+          "answer": "are allowed"
+        },
+        {
+          "question": "You ____ be 18 to vote in most countries.",
+          "options": ["must", "have to", "both are correct"],
+          "answer": "both are correct"
+        },
+        {
+          "question": "You ____ worry about the cost. It's covered.",
+          "options": ["mustn't", "don't have to", "can't"],
+          "answer": "don't have to"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "multiple_choice",
+      "title": "Advice & Recommendation",
+      "instruction": "Choose the best modal for giving advice.",
+      "questions": [
+        {
+          "question": "You ____ see a doctor about that cough.",
+          "options": ["should", "must", "have to"],
+          "answer": "should"
+        },
+        {
+          "question": "You ____ leave now or you'll miss the train.",
+          "options": ["should", "had better", "ought to"],
+          "answer": "had better"
+        },
+        {
+          "question": "She ____ to study harder if she wants to pass.",
+          "options": ["should", "ought", "had better"],
+          "answer": "ought"
+        },
+        {
+          "question": "You ____ eat so much junk food. It's unhealthy.",
+          "options": ["shouldn't", "mustn't", "don't have to"],
+          "answer": "shouldn't"
+        },
+        {
+          "question": "We ____ book the tickets soon before they sell out.",
+          "options": ["should", "must", "have to"],
+          "answer": "should"
+        },
+        {
+          "question": "You ____ not tell him the truth. He'll be very upset.",
+          "options": ["should", "had better", "ought"],
+          "answer": "had better"
+        },
+        {
+          "question": "They ____ to apologize for their behavior.",
+          "options": ["should", "ought", "had better"],
+          "answer": "ought"
+        },
+        {
+          "question": "You ____ drive so fast in this weather.",
+          "options": ["shouldn't", "mustn't", "don't have to"],
+          "answer": "shouldn't"
+        },
+        {
+          "question": "I ____ start exercising more regularly.",
+          "options": ["should", "must", "have to"],
+          "answer": "should"
+        },
+        {
+          "question": "You ____ be more careful with your money.",
+          "options": ["should", "must", "have to"],
+          "answer": "should"
+        },
+        {
+          "question": "We ____ leave soon. The traffic will be terrible.",
+          "options": ["should", "had better", "ought to"],
+          "answer": "had better"
+        },
+        {
+          "question": "You ____ to respect your elders.",
+          "options": ["should", "ought", "had better"],
+          "answer": "ought"
+        },
+        {
+          "question": "She ____ smoke so much. It's bad for her health.",
+          "options": ["shouldn't", "mustn't", "doesn't have to"],
+          "answer": "shouldn't"
+        },
+        {
+          "question": "You ____ try the new restaurant. It's excellent.",
+          "options": ["should", "must", "have to"],
+          "answer": "should"
+        },
+        {
+          "question": "I ____ not forget to call my mother today.",
+          "options": ["should", "had better", "ought"],
+          "answer": "had better"
+        },
+        {
+          "question": "They ____ to be more punctual.",
+          "options": ["should", "ought", "had better"],
+          "answer": "ought"
+        },
+        {
+          "question": "You ____ waste your time on social media.",
+          "options": ["shouldn't", "mustn't", "don't have to"],
+          "answer": "shouldn't"
+        },
+        {
+          "question": "We ____ save more money for emergencies.",
+          "options": ["should", "must", "have to"],
+          "answer": "should"
+        },
+        {
+          "question": "You ____ take an umbrella. It looks like rain.",
+          "options": ["should", "had better", "ought to"],
+          "answer": "had better"
+        },
+        {
+          "question": "He ____ to work harder on his pronunciation.",
+          "options": ["should", "ought", "had better"],
+          "answer": "ought"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "multiple_choice",
+      "title": "Deduction & Speculation (Present)",
+      "instruction": "Choose the modal that shows the correct level of certainty.",
+      "questions": [
+        {
+          "question": "She's not answering. She ____ be asleep.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ be at work. His car isn't in the driveway.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "That ____ be true. It sounds impossible.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ be on vacation. I'm not sure.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "She ____ be the new manager. She's too young.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "He ____ be tired. He's been working all day.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "This ____ be the right address. Let me check again.",
+          "options": ["must", "might not", "can't"],
+          "answer": "might not"
+        },
+        {
+          "question": "She ____ be joking. She looks very serious.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ be lost. They've been driving for hours.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ know the answer. He's an expert.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "That ____ be her sister. They look nothing alike.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "She ____ be at the gym. She usually goes at this time.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "He ____ be hungry. He just ate lunch.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ be happy with the results. They're celebrating.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "This ____ be the best solution. There might be better options.",
+          "options": ["must", "might not", "can't"],
+          "answer": "might not"
+        },
+        {
+          "question": "She ____ be ill. She looks perfectly fine.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "He ____ be at home. The lights are on.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "That ____ be expensive. It's a luxury brand.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "She ____ be American. She has a British accent.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ be waiting for us. We're very late.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "multiple_choice",
+      "title": "Deduction & Speculation (Past)",
+      "instruction": "Choose the correct modal for past deduction.",
+      "questions": [
+        {
+          "question": "She ____ have forgotten about the meeting.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ have taken the wrong train.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "They ____ have finished already. It's too soon.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "She ____ have been very upset when she heard the news.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ have seen me. I was standing right there.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "They ____ have left early. Their coats are gone.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "She ____ have known about the surprise party.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "He ____ have been at home. His car was at the office.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ have enjoyed the concert. They're still talking about it.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "She ____ have received my email. I sent it yesterday.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ have been joking. He looked serious.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ have missed the bus. That's why they're late.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "She ____ have studied hard. She got an A.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ have heard you. He was wearing headphones.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ have been surprised by the announcement.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "She ____ have gone to the party. I'm not sure.",
+          "options": ["must", "might", "can't"],
+          "answer": "might"
+        },
+        {
+          "question": "He ____ have been there. He was in another city.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        },
+        {
+          "question": "They ____ have worked all night. They look exhausted.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "She ____ have lost her keys. She's looking everywhere.",
+          "options": ["must", "might", "can't"],
+          "answer": "must"
+        },
+        {
+          "question": "He ____ have understood the instructions. He did it wrong.",
+          "options": ["must", "might", "can't"],
+          "answer": "can't"
+        }
+      ]
+    }
+  ]
+}

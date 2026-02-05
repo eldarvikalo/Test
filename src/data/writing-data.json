@@ -1,0 +1,971 @@
+{
+  "meta": {
+    "title": "Priprema za B2 Pisanje",
+    "description": "Vježbe vokabulara i fraza za Cambridge B2 nivo",
+    "created_at": "2026-01-29"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "type": "multiple_choice_verbs",
+      "title": "Odaberi najjaču zamjenu za glagol",
+      "instruction": "Odaberi B2/C1 glagol koji najbolje zamjenjuje običnu riječ u zagradi.",
+      "questions": [
+        {
+          "question": "We need to (show) ____ our commitment to the project.",
+          "weak_word": "show",
+          "options": ["demonstrate", "illustrate", "display", "exhibit"],
+          "answer": "demonstrate"
+        },
+        {
+          "question": "The government needs to (deal with) ____ the issue of pollution.",
+          "weak_word": "deal with",
+          "options": ["address", "tackle", "handle", "manage"],
+          "answer": "address"
+        },
+        {
+          "question": "This plan will (help to do) ____ students to study harder.",
+          "weak_word": "help to do",
+          "options": ["encourage", "motivate", "inspire", "stimulate"],
+          "answer": "encourage"
+        },
+        {
+          "question": "We must (get) ____ the necessary permissions.",
+          "weak_word": "get",
+          "options": ["acquire", "obtain", "secure", "procure"],
+          "answer": "acquire"
+        },
+        {
+          "question": "The manager decided to (start) ____ the new rules immediately.",
+          "weak_word": "start",
+          "options": ["implement", "execute", "initiate", "establish"],
+          "answer": "implement"
+        },
+        {
+          "question": "The research aims to (look at) ____ the effects of climate change.",
+          "weak_word": "look at",
+          "options": ["examine", "investigate", "analyze", "scrutinize"],
+          "answer": "examine"
+        },
+        {
+          "question": "We should (keep) ____ our cultural traditions.",
+          "weak_word": "keep",
+          "options": ["preserve", "maintain", "conserve", "protect"],
+          "answer": "preserve"
+        },
+        {
+          "question": "The company plans to (make bigger) ____ its operations.",
+          "weak_word": "make bigger",
+          "options": ["expand", "enlarge", "extend", "broaden"],
+          "answer": "expand"
+        },
+        {
+          "question": "The new law will (stop) ____ discrimination in the workplace.",
+          "weak_word": "stop",
+          "options": ["eliminate", "eradicate", "abolish", "remove"],
+          "answer": "eliminate"
+        },
+        {
+          "question": "We need to (make better) ____ our communication skills.",
+          "weak_word": "make better",
+          "options": ["enhance", "improve", "refine", "develop"],
+          "answer": "enhance"
+        },
+        {
+          "question": "The study will (check) ____ the effectiveness of the treatment.",
+          "weak_word": "check",
+          "options": ["assess", "evaluate", "test", "measure"],
+          "answer": "assess"
+        },
+        {
+          "question": "This policy aims to (help) ____ economic growth.",
+          "weak_word": "help",
+          "options": ["facilitate", "promote", "support", "foster"],
+          "answer": "facilitate"
+        },
+        {
+          "question": "The evidence will (prove) ____ our hypothesis.",
+          "weak_word": "prove",
+          "options": ["validate", "confirm", "verify", "substantiate"],
+          "answer": "validate"
+        },
+        {
+          "question": "We must (keep up) ____ high standards of quality.",
+          "weak_word": "keep up",
+          "options": ["maintain", "sustain", "uphold", "preserve"],
+          "answer": "maintain"
+        },
+        {
+          "question": "The report will (show) ____ the main findings.",
+          "weak_word": "show",
+          "options": ["highlight", "emphasize", "reveal", "present"],
+          "answer": "highlight"
+        },
+        {
+          "question": "This approach will (make sure) ____ better results.",
+          "weak_word": "make sure",
+          "options": ["ensure", "guarantee", "secure", "assure"],
+          "answer": "ensure"
+        },
+        {
+          "question": "The data (shows) ____ a clear trend.",
+          "weak_word": "shows",
+          "options": ["indicates", "reveals", "suggests", "demonstrates"],
+          "answer": "indicates"
+        },
+        {
+          "question": "We should (think about) ____ alternative solutions.",
+          "weak_word": "think about",
+          "options": ["consider", "contemplate", "evaluate", "explore"],
+          "answer": "consider"
+        },
+        {
+          "question": "The company will (use) ____ new technology.",
+          "weak_word": "use",
+          "options": ["utilize", "employ", "implement", "adopt"],
+          "answer": "utilize"
+        },
+        {
+          "question": "This will (make worse) ____ the existing problems.",
+          "weak_word": "make worse",
+          "options": ["exacerbate", "aggravate", "intensify", "worsen"],
+          "answer": "exacerbate"
+        },
+        {
+          "question": "The program aims to (lessen) ____ poverty.",
+          "weak_word": "lessen",
+          "options": ["alleviate", "reduce", "diminish", "mitigate"],
+          "answer": "alleviate"
+        },
+        {
+          "question": "We need to (build) ____ trust with our clients.",
+          "weak_word": "build",
+          "options": ["establish", "develop", "create", "foster"],
+          "answer": "establish"
+        },
+        {
+          "question": "The findings (support) ____ previous research.",
+          "weak_word": "support",
+          "options": ["corroborate", "confirm", "validate", "reinforce"],
+          "answer": "corroborate"
+        },
+        {
+          "question": "This will (change) ____ the way we work.",
+          "weak_word": "change",
+          "options": ["transform", "alter", "modify", "revolutionize"],
+          "answer": "transform"
+        },
+        {
+          "question": "The government should (give) ____ more resources to education.",
+          "weak_word": "give",
+          "options": ["allocate", "assign", "distribute", "provide"],
+          "answer": "allocate"
+        },
+        {
+          "question": "We must (understand) ____ the complexity of the issue.",
+          "weak_word": "understand",
+          "options": ["comprehend", "grasp", "appreciate", "recognize"],
+          "answer": "comprehend"
+        },
+        {
+          "question": "The results (go against) ____ our initial assumptions.",
+          "weak_word": "go against",
+          "options": ["contradict", "oppose", "challenge", "refute"],
+          "answer": "contradict"
+        },
+        {
+          "question": "This measure will (hold back) ____ further development.",
+          "weak_word": "hold back",
+          "options": ["hinder", "impede", "obstruct", "restrict"],
+          "answer": "hinder"
+        },
+        {
+          "question": "The team needs to (work together) ____ more effectively.",
+          "weak_word": "work together",
+          "options": ["collaborate", "cooperate", "coordinate", "unite"],
+          "answer": "collaborate"
+        },
+        {
+          "question": "We should (talk about) ____ this issue in detail.",
+          "weak_word": "talk about",
+          "options": ["discuss", "debate", "examine", "analyze"],
+          "answer": "discuss"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice_adjectives",
+      "title": "Odaberi najjači pridjev",
+      "instruction": "Odaberi B2/C1 pridjev koji najbolje zamjenjuje običan pridjev u zagradi.",
+      "questions": [
+        {
+          "question": "The results were (very bad) ____.",
+          "weak_word": "very bad",
+          "options": ["disastrous", "terrible", "awful", "catastrophic"],
+          "answer": "disastrous"
+        },
+        {
+          "question": "This is a (very important) ____ decision.",
+          "weak_word": "very important",
+          "options": ["crucial", "vital", "essential", "critical"],
+          "answer": "crucial"
+        },
+        {
+          "question": "The evidence is (clear) ____.",
+          "weak_word": "clear",
+          "options": ["compelling", "obvious", "evident", "convincing"],
+          "answer": "compelling"
+        },
+        {
+          "question": "The situation is (very serious) ____.",
+          "weak_word": "very serious",
+          "options": ["critical", "grave", "severe", "dire"],
+          "answer": "critical"
+        },
+        {
+          "question": "This is a (big) ____ achievement.",
+          "weak_word": "big",
+          "options": ["significant", "major", "substantial", "considerable"],
+          "answer": "significant"
+        },
+        {
+          "question": "The data shows (clear) ____ patterns.",
+          "weak_word": "clear",
+          "options": ["evident", "obvious", "apparent", "distinct"],
+          "answer": "evident"
+        },
+        {
+          "question": "The impact was (huge) ____.",
+          "weak_word": "huge",
+          "options": ["substantial", "enormous", "massive", "significant"],
+          "answer": "substantial"
+        },
+        {
+          "question": "This is a (hard) ____ problem to solve.",
+          "weak_word": "hard",
+          "options": ["complex", "difficult", "challenging", "complicated"],
+          "answer": "complex"
+        },
+        {
+          "question": "The findings are (interesting) ____.",
+          "weak_word": "interesting",
+          "options": ["remarkable", "fascinating", "intriguing", "noteworthy"],
+          "answer": "remarkable"
+        },
+        {
+          "question": "The change was (sudden) ____.",
+          "weak_word": "sudden",
+          "options": ["abrupt", "unexpected", "rapid", "swift"],
+          "answer": "abrupt"
+        },
+        {
+          "question": "The report provides (useful) ____ information.",
+          "weak_word": "useful",
+          "options": ["valuable", "helpful", "beneficial", "practical"],
+          "answer": "valuable"
+        },
+        {
+          "question": "This is a (lasting) ____ solution.",
+          "weak_word": "lasting",
+          "options": ["sustainable", "permanent", "enduring", "durable"],
+          "answer": "sustainable"
+        },
+        {
+          "question": "The difference is (easy to see) ____.",
+          "weak_word": "easy to see",
+          "options": ["noticeable", "obvious", "apparent", "visible"],
+          "answer": "noticeable"
+        },
+        {
+          "question": "The approach is (new) ____.",
+          "weak_word": "new",
+          "options": ["innovative", "novel", "original", "fresh"],
+          "answer": "innovative"
+        },
+        {
+          "question": "The results are (believable) ____.",
+          "weak_word": "believable",
+          "options": ["credible", "reliable", "trustworthy", "authentic"],
+          "answer": "credible"
+        },
+        {
+          "question": "The growth was (very fast) ____.",
+          "weak_word": "very fast",
+          "options": ["rapid", "swift", "accelerated", "speedy"],
+          "answer": "rapid"
+        },
+        {
+          "question": "This is a (complete) ____ analysis.",
+          "weak_word": "complete",
+          "options": ["comprehensive", "thorough", "extensive", "detailed"],
+          "answer": "comprehensive"
+        },
+        {
+          "question": "The policy is (good for everyone) ____.",
+          "weak_word": "good for everyone",
+          "options": ["beneficial", "advantageous", "favorable", "positive"],
+          "answer": "beneficial"
+        },
+        {
+          "question": "The problem is (very difficult) ____.",
+          "weak_word": "very difficult",
+          "options": ["challenging", "demanding", "arduous", "formidable"],
+          "answer": "challenging"
+        },
+        {
+          "question": "The response was (quick) ____.",
+          "weak_word": "quick",
+          "options": ["prompt", "immediate", "swift", "rapid"],
+          "answer": "prompt"
+        },
+        {
+          "question": "The explanation was (confusing) ____.",
+          "weak_word": "confusing",
+          "options": ["ambiguous", "unclear", "puzzling", "perplexing"],
+          "answer": "ambiguous"
+        },
+        {
+          "question": "The decision was (smart) ____.",
+          "weak_word": "smart",
+          "options": ["prudent", "wise", "sensible", "judicious"],
+          "answer": "prudent"
+        },
+        {
+          "question": "The mistake was (small) ____.",
+          "weak_word": "small",
+          "options": ["minor", "trivial", "insignificant", "negligible"],
+          "answer": "minor"
+        },
+        {
+          "question": "The weather was (very cold) ____.",
+          "weak_word": "very cold",
+          "options": ["frigid", "freezing", "icy", "bitter"],
+          "answer": "frigid"
+        },
+        {
+          "question": "The performance was (amazing) ____.",
+          "weak_word": "amazing",
+          "options": ["exceptional", "outstanding", "remarkable", "extraordinary"],
+          "answer": "exceptional"
+        },
+        {
+          "question": "The task was (boring) ____.",
+          "weak_word": "boring",
+          "options": ["tedious", "monotonous", "dull", "mundane"],
+          "answer": "tedious"
+        },
+        {
+          "question": "The building is (very old) ____.",
+          "weak_word": "very old",
+          "options": ["ancient", "historic", "aged", "antiquated"],
+          "answer": "ancient"
+        },
+        {
+          "question": "The news was (shocking) ____.",
+          "weak_word": "shocking",
+          "options": ["startling", "surprising", "astonishing", "stunning"],
+          "answer": "startling"
+        },
+        {
+          "question": "The price is (very expensive) ____.",
+          "weak_word": "very expensive",
+          "options": ["exorbitant", "costly", "steep", "prohibitive"],
+          "answer": "exorbitant"
+        },
+        {
+          "question": "The room was (very quiet) ____.",
+          "weak_word": "very quiet",
+          "options": ["silent", "peaceful", "tranquil", "serene"],
+          "answer": "silent"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "replace_weak_word",
+      "title": "Zamijeni 'običnu' riječ moćnom riječju",
+      "instruction": "U rečenici je data riječ u zagradi koja je prejednostavna. Napiši B2/C1 zamjenu.",
+      "questions": [
+        {
+          "question": "We need to (show) ____ our commitment to the project.",
+          "weak_word": "show",
+          "answer": "demonstrate"
+        },
+        {
+          "question": "The government needs to (deal with) ____ the issue of pollution.",
+          "weak_word": "deal with",
+          "answer": "address"
+        },
+        {
+          "question": "This plan will (help to do) ____ students to study harder.",
+          "weak_word": "help to do",
+          "answer": "encourage"
+        },
+        {
+          "question": "We must (get) ____ the necessary permissions.",
+          "weak_word": "get",
+          "answer": "acquire"
+        },
+        {
+          "question": "The manager decided to (start) ____ the new rules immediately.",
+          "weak_word": "start",
+          "answer": "implement"
+        },
+        {
+          "question": "The research aims to (look at) ____ the effects of climate change.",
+          "weak_word": "look at",
+          "answer": "examine"
+        },
+        {
+          "question": "We should (keep) ____ our cultural traditions.",
+          "weak_word": "keep",
+          "answer": "preserve"
+        },
+        {
+          "question": "The company plans to (make bigger) ____ its operations.",
+          "weak_word": "make bigger",
+          "answer": "expand"
+        },
+        {
+          "question": "The new law will (stop) ____ discrimination in the workplace.",
+          "weak_word": "stop",
+          "answer": "eliminate"
+        },
+        {
+          "question": "We need to (make better) ____ our communication skills.",
+          "weak_word": "make better",
+          "answer": "enhance"
+        },
+        {
+          "question": "The study will (check) ____ the effectiveness of the treatment.",
+          "weak_word": "check",
+          "answer": "assess"
+        },
+        {
+          "question": "This policy aims to (help) ____ economic growth.",
+          "weak_word": "help",
+          "answer": "facilitate"
+        },
+        {
+          "question": "The evidence will (prove) ____ our hypothesis.",
+          "weak_word": "prove",
+          "answer": "validate"
+        },
+        {
+          "question": "We must (keep up) ____ high standards of quality.",
+          "weak_word": "keep up",
+          "answer": "maintain"
+        },
+        {
+          "question": "The report will (show) ____ the main findings.",
+          "weak_word": "show",
+          "answer": "highlight"
+        },
+        {
+          "question": "This approach will (make sure) ____ better results.",
+          "weak_word": "make sure",
+          "answer": "ensure"
+        },
+        {
+          "question": "The data (shows) ____ a clear trend.",
+          "weak_word": "shows",
+          "answer": "indicates"
+        },
+        {
+          "question": "We should (think about) ____ alternative solutions.",
+          "weak_word": "think about",
+          "answer": "consider"
+        },
+        {
+          "question": "The company will (use) ____ new technology.",
+          "weak_word": "use",
+          "answer": "utilize"
+        },
+        {
+          "question": "This will (make worse) ____ the existing problems.",
+          "weak_word": "make worse",
+          "answer": "exacerbate"
+        },
+        {
+          "question": "The program aims to (lessen) ____ poverty.",
+          "weak_word": "lessen",
+          "answer": "alleviate"
+        },
+        {
+          "question": "We need to (build) ____ trust with our clients.",
+          "weak_word": "build",
+          "answer": "establish"
+        },
+        {
+          "question": "The findings (support) ____ previous research.",
+          "weak_word": "support",
+          "answer": "corroborate"
+        },
+        {
+          "question": "This will (change) ____ the way we work.",
+          "weak_word": "change",
+          "answer": "transform"
+        },
+        {
+          "question": "The government should (give) ____ more resources to education.",
+          "weak_word": "give",
+          "answer": "allocate"
+        },
+        {
+          "question": "We must (understand) ____ the complexity of the issue.",
+          "weak_word": "understand",
+          "answer": "comprehend"
+        },
+        {
+          "question": "The results (go against) ____ our initial assumptions.",
+          "weak_word": "go against",
+          "answer": "contradict"
+        },
+        {
+          "question": "This measure will (hold back) ____ further development.",
+          "weak_word": "hold back",
+          "answer": "hinder"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "replace_weak_adjective",
+      "title": "Zamijeni 'običan' pridjev moćnim pridjevom",
+      "instruction": "U rečenici je dat pridjev u zagradi koji je prejednostavan. Napiši B2/C1 zamjenu.",
+      "questions": [
+        {
+          "question": "The results were (very bad) ____.",
+          "weak_word": "very bad",
+          "answer": "disastrous"
+        },
+        {
+          "question": "This is a (very important) ____ decision.",
+          "weak_word": "very important",
+          "answer": "crucial"
+        },
+        {
+          "question": "The evidence is (clear) ____.",
+          "weak_word": "clear",
+          "answer": "compelling"
+        },
+        {
+          "question": "The situation is (very serious) ____.",
+          "weak_word": "very serious",
+          "answer": "critical"
+        },
+        {
+          "question": "This is a (big) ____ achievement.",
+          "weak_word": "big",
+          "answer": "significant"
+        },
+        {
+          "question": "The data shows (clear) ____ patterns.",
+          "weak_word": "clear",
+          "answer": "evident"
+        },
+        {
+          "question": "The impact was (huge) ____.",
+          "weak_word": "huge",
+          "answer": "substantial"
+        },
+        {
+          "question": "This is a (hard) ____ problem to solve.",
+          "weak_word": "hard",
+          "answer": "complex"
+        },
+        {
+          "question": "The findings are (interesting) ____.",
+          "weak_word": "interesting",
+          "answer": "remarkable"
+        },
+        {
+          "question": "The change was (sudden) ____.",
+          "weak_word": "sudden",
+          "answer": "abrupt"
+        },
+        {
+          "question": "The report provides (useful) ____ information.",
+          "weak_word": "useful",
+          "answer": "valuable"
+        },
+        {
+          "question": "This is a (lasting) ____ solution.",
+          "weak_word": "lasting",
+          "answer": "sustainable"
+        },
+        {
+          "question": "The difference is (easy to see) ____.",
+          "weak_word": "easy to see",
+          "answer": "noticeable"
+        },
+        {
+          "question": "The approach is (new) ____.",
+          "weak_word": "new",
+          "answer": "innovative"
+        },
+        {
+          "question": "The results are (believable) ____.",
+          "weak_word": "believable",
+          "answer": "credible"
+        },
+        {
+          "question": "The growth was (very fast) ____.",
+          "weak_word": "very fast",
+          "answer": "rapid"
+        },
+        {
+          "question": "This is a (complete) ____ analysis.",
+          "weak_word": "complete",
+          "answer": "comprehensive"
+        },
+        {
+          "question": "The policy is (good for everyone) ____.",
+          "weak_word": "good for everyone",
+          "answer": "beneficial"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "connector_choice",
+      "title": "Odaberi pravi veznik (Logika)",
+      "instruction": "Odaberi veznik koji najbolje odgovara logici rečenice (Kontrast ili Dodavanje).",
+      "questions": [
+        {
+          "question": "The car is very expensive. ____, it is extremely safe.",
+          "options": ["Furthermore", "However", "Therefore"],
+          "answer": "However"
+        },
+        {
+          "question": "Reading improves your vocabulary. ____, it helps with focus.",
+          "options": ["Despite the fact that", "Moreover", "Conversely"],
+          "answer": "Moreover"
+        },
+        {
+          "question": "____ the bad weather, we went for a walk.",
+          "options": ["Although", "Despite the fact that", "Whereas"],
+          "answer": "Despite the fact that"
+        },
+        {
+          "question": "He is very rich, ____ his brother is quite poor.",
+          "options": ["whereas", "therefore", "in addition"],
+          "answer": "whereas"
+        },
+        {
+          "question": "The project was challenging. ____, we completed it on time.",
+          "options": ["Nevertheless", "Similarly", "As a result"],
+          "answer": "Nevertheless"
+        },
+        {
+          "question": "____ the high cost, the product is worth buying.",
+          "options": ["Despite", "Because of", "Due to"],
+          "answer": "Despite"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "translation_bos_eng",
+      "title": "Prevedi na engleski",
+      "instruction": "Prevedi zadatu riječ ili frazu sa našeg na engleski (koristi B2 izraz).",
+      "questions": [
+        {
+          "question": "Unatoč činjenici da...",
+          "answer": "Despite the fact that"
+        },
+        {
+          "question": "Štaviše / Pored toga",
+          "answer": "Furthermore"
+        },
+        {
+          "question": "Posljedično",
+          "answer": "Consequently"
+        },
+        {
+          "question": "Čvrsto vjerujem da...",
+          "answer": "I firmly believe that"
+        },
+        {
+          "question": "Značajan broj...",
+          "answer": "A significant number of"
+        },
+        {
+          "question": "Vrijedno je napomenuti da...",
+          "answer": "It is worth noting that"
+        },
+        {
+          "question": "Uzimajući u obzir...",
+          "answer": "Taking into account"
+        },
+        {
+          "question": "Nema sumnje da...",
+          "answer": "There is no doubt that"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "context_usage",
+      "title": "Esej ili Report?",
+      "instruction": "Odredi da li se data riječ/fraza češće koristi za Esej, Report ili Oba.",
+      "questions": [
+        {
+          "question": "Purchase",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Report"
+        },
+        {
+          "question": "What is more",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Essay"
+        },
+        {
+          "question": "Conduct (research)",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Report"
+        },
+        {
+          "question": "It seems to me that...",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Essay"
+        },
+        {
+          "question": "Enforce",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Report"
+        },
+        {
+          "question": "In my opinion",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Essay"
+        },
+        {
+          "question": "Implement",
+          "options": ["Essay", "Report", "Both"],
+          "answer": "Both"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "adjective_matching",
+      "title": "Poveži definiciju sa pridjevom",
+      "instruction": "Na osnovu definicije (običnih riječi), pronađi B2 pridjev.",
+      "questions": [
+        {
+          "question": "Very bad / terrible",
+          "answer": "Disastrous"
+        },
+        {
+          "question": "Rich / wealthy",
+          "answer": "Affluent"
+        },
+        {
+          "question": "Confusing / puzzling",
+          "answer": "Baffling"
+        },
+        {
+          "question": "Real / genuine",
+          "answer": "Authentic"
+        },
+        {
+          "question": "Worrying / shocking",
+          "answer": "Alarming"
+        },
+        {
+          "question": "Very important / crucial",
+          "answer": "Vital"
+        },
+        {
+          "question": "Very big / huge",
+          "answer": "Substantial"
+        },
+        {
+          "question": "Lasting / permanent",
+          "answer": "Enduring"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "gap_fill_verbs",
+      "title": "Popuni praznine (Glagoli)",
+      "instruction": "Ubaci odgovarajući glagol u rečenicu.",
+      "questions": [
+        {
+          "question": "The new manager wants to ____ a new system for tracking hours.",
+          "options": ["establish", "consume", "undermine"],
+          "answer": "establish"
+        },
+        {
+          "question": "Lack of sleep can ____ your ability to concentrate.",
+          "options": ["undermine", "purchase", "conduct"],
+          "answer": "undermine"
+        },
+        {
+          "question": "We need to ____ the results carefully before making a decision.",
+          "options": ["evaluate", "abandon", "alarm"],
+          "answer": "evaluate"
+        },
+        {
+          "question": "Please ____ that you have received this email.",
+          "options": ["acknowledge", "accumulate", "accelerate"],
+          "answer": "acknowledge"
+        },
+        {
+          "question": "The company decided to ____ the outdated policy.",
+          "options": ["abolish", "enhance", "maintain"],
+          "answer": "abolish"
+        },
+        {
+          "question": "We must ____ the environmental impact of our actions.",
+          "options": ["consider", "ignore", "dismiss"],
+          "answer": "consider"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "phrase_scramble",
+      "title": "Složi 'Moćnu rečenicu'",
+      "instruction": "Poredaj riječi ispravnim redoslijedom.",
+      "questions": [
+        {
+          "scrambled": ["suggests", "evidence", "The", "that"],
+          "answer": "The evidence suggests that"
+        },
+        {
+          "scrambled": ["doubt", "no", "is", "There", "that"],
+          "answer": "There is no doubt that"
+        },
+        {
+          "scrambled": ["beneficial", "be", "would", "It", "to"],
+          "answer": "It would be beneficial to"
+        },
+        {
+          "scrambled": ["worth", "point", "A", "mentioning", "is"],
+          "answer": "A point worth mentioning is"
+        },
+        {
+          "scrambled": ["account", "into", "Taking", "that"],
+          "answer": "Taking into account that"
+        },
+        {
+          "scrambled": ["argued", "be", "could", "It", "that"],
+          "answer": "It could be argued that"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "synonym_pairs",
+      "title": "Parovi sinonima",
+      "instruction": "Koja je B2 riječ sinonim za navedenu običnu riječ?",
+      "questions": [
+        {
+          "question": "stop doing / give up",
+          "answer": "abandon"
+        },
+        {
+          "question": "gather / collect",
+          "answer": "accumulate"
+        },
+        {
+          "question": "happen faster / speed up",
+          "answer": "accelerate"
+        },
+        {
+          "question": "frighten / worry",
+          "answer": "alarm"
+        },
+        {
+          "question": "help",
+          "answer": "aid"
+        },
+        {
+          "question": "make better / improve",
+          "answer": "enhance"
+        },
+        {
+          "question": "keep / maintain",
+          "answer": "sustain"
+        },
+        {
+          "question": "show / reveal",
+          "answer": "illustrate"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "preposition_check",
+      "title": "Gramatička preciznost (Prijedlozi)",
+      "instruction": "Dopuni frazu ispravnim prijedlogom.",
+      "questions": [
+        {
+          "question": "In addition ____...",
+          "answer": "to"
+        },
+        {
+          "question": "Due ____ the weather...",
+          "answer": "to"
+        },
+        {
+          "question": "____ the other hand...",
+          "answer": "On"
+        },
+        {
+          "question": "As a result ____...",
+          "answer": "of"
+        },
+        {
+          "question": "With regard ____...",
+          "answer": "to"
+        },
+        {
+          "question": "____ contrast to...",
+          "answer": "In"
+        },
+        {
+          "question": "____ spite of...",
+          "answer": "In"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "report_trends",
+      "title": "Opisivanje trendova (Report)",
+      "instruction": "Izaberi frazu koja najbolje opisuje trend ili količinu.",
+      "questions": [
+        {
+          "question": "Instead of saying 'A lot of people', in a report you should say:",
+          "options": ["A significant number of", "I think many people", "Huge crowds"],
+          "answer": "A significant number of"
+        },
+        {
+          "question": "Instead of saying 'Better', use:",
+          "options": ["A noticeable improvement", "Good change", "Nicer"],
+          "answer": "A noticeable improvement"
+        },
+        {
+          "question": "Instead of 'Many different products', use:",
+          "options": ["A wide range of products", "A big list of products", "Various stuff"],
+          "answer": "A wide range of products"
+        },
+        {
+          "question": "Instead of 'Got worse', use:",
+          "options": ["Deteriorated", "Went bad", "Became not good"],
+          "answer": "Deteriorated"
+        },
+        {
+          "question": "Instead of 'Went up a lot', use:",
+          "options": ["Increased substantially", "Got bigger", "Rose up high"],
+          "answer": "Increased substantially"
+        }
+      ]
+    }
+  ]
+}
