@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "title": "Use of English - B2 First",
+    "description": "Cambridge B2 First Use of English practice tests",
+    "level": "B2"
+  },
+  "exercises": [
+    {
+      "id": 1,
+      "type": "multiple_choice_cloze",
+      "title": "Multiple-Choice Cloze - Test 1",
+      "instruction": "For questions 1-8, read the text below and decide which answer (A, B, C or D) best fits each gap.",
+      "text": "The Benefits of Learning a Musical Instrument\n\nLearning to play a musical instrument can be one of the most (1) ____ experiences in life. Not only does it provide hours of entertainment, but it also (2) ____ numerous cognitive benefits. Research has shown that musicians tend to have better memory and attention (3) ____ than non-musicians.\n\nMoreover, playing an instrument can significantly (4) ____ your creativity and problem-solving skills. When you learn a new piece of music, you're essentially learning a new language, which (5) ____ your brain to think in different ways.\n\nMany people (6) ____ that they don't have enough time to learn an instrument, but even practicing for just 15 minutes a day can (7) ____ a real difference. The key is to be consistent and patient with yourself. Remember, every expert was once a (8) ____, and the journey of learning is just as important as the destination.",
+      "questions": [
+        {"number": 1, "options": ["A) rewarding", "B) awarded", "C) reward", "D) rewards"], "answer": "A) rewarding"},
+        {"number": 2, "options": ["A) offers", "B) gives", "C) provides", "D) supplies"], "answer": "A) offers"},
+        {"number": 3, "options": ["A) spans", "B) ranges", "C) levels", "D) degrees"], "answer": "A) spans"},
+        {"number": 4, "options": ["A) enhance", "B) increase", "C) raise", "D) grow"], "answer": "A) enhance"},
+        {"number": 5, "options": ["A) forces", "B) makes", "C) requires", "D) demands"], "answer": "C) requires"},
+        {"number": 6, "options": ["A) complain", "B) argue", "C) discuss", "D) debate"], "answer": "A) complain"},
+        {"number": 7, "options": ["A) do", "B) make", "C) have", "D) take"], "answer": "B) make"},
+        {"number": 8, "options": ["A) beginner", "B) starter", "C) learner", "D) novice"], "answer": "A) beginner"}
+      ]
+    },
+    {
+      "id": 2,
+      "type": "multiple_choice_cloze",
+      "title": "Multiple-Choice Cloze - Test 2",
+      "instruction": "For questions 1-8, read the text below and decide which answer (A, B, C or D) best fits each gap.",
+      "text": "The Rise of Remote Work\n\nThe COVID-19 pandemic has (1) ____ about a dramatic shift in how we work. Companies that once (2) ____ on having employees in the office have had to adapt to remote working arrangements. This change has (3) ____ both advantages and challenges.\n\nOne of the main benefits is the flexibility it (4) ____. Employees can now work from anywhere, which has led to improved work-life balance for many. However, some people (5) ____ that working from home can be isolating and makes it harder to (6) ____ with colleagues.\n\nDespite these concerns, many experts believe that remote work is here to (7) ____. Companies are now investing in technology and training to (8) ____ that their teams can work effectively from anywhere in the world.",
+      "questions": [
+        {"number": 1, "options": ["A) brought", "B) made", "C) taken", "D) given"], "answer": "A) brought"},
+        {"number": 2, "options": ["A) insisted", "B) demanded", "C) required", "D) depended"], "answer": "A) insisted"},
+        {"number": 3, "options": ["A) presented", "B) shown", "C) displayed", "D) revealed"], "answer": "A) presented"},
+        {"number": 4, "options": ["A) gives", "B) offers", "C) presents", "D) supplies"], "answer": "B) offers"},
+        {"number": 5, "options": ["A) argue", "B) claim", "C) state", "D) mention"], "answer": "A) argue"},
+        {"number": 6, "options": ["A) connect", "B) link", "C) join", "D) attach"], "answer": "A) connect"},
+        {"number": 7, "options": ["A) remain", "B) stay", "C) continue", "D) last"], "answer": "B) stay"},
+        {"number": 8, "options": ["A) ensure", "B) assure", "C) secure", "D) guarantee"], "answer": "A) ensure"}
+      ]
+    },
+    {
+      "id": 3,
+      "type": "open_cloze",
+      "title": "Open Cloze - Test 1",
+      "instruction": "For questions 1-8, read the text below and think of the word which best fits each gap. Use only one word in each gap.",
+      "text": "The Importance of Sleep\n\nMost people know that getting enough sleep is important, but many of (1) ____ don't realize just how crucial it is for our health. Sleep is not just a time (2) ____ our bodies rest; it's when important processes take place that help us function properly.\n\nDuring sleep, our brains process and store information from the day. This is (3) ____ students are often advised to get a good night's sleep before an exam. Without adequate sleep, our ability to concentrate and make decisions is significantly (4) ____.\n\nExperts recommend that adults should aim (5) ____ seven to nine hours of sleep per night. However, it's not just about quantity – quality matters too. To improve your sleep quality, try to go to bed (6) ____ the same time each night and avoid using electronic devices for at least an hour before bedtime. (7) ____ you follow these simple tips, you'll likely notice an improvement in (8) ____ you feel during the day.",
+      "questions": [
+        {"number": 1, "answer": "us"},
+        {"number": 2, "answer": "when"},
+        {"number": 3, "answer": "why"},
+        {"number": 4, "answer": "reduced"},
+        {"number": 5, "answer": "for"},
+        {"number": 6, "answer": "at"},
+        {"number": 7, "answer": "If"},
+        {"number": 8, "answer": "how"}
+      ]
+    },
+    {
+      "id": 4,
+      "type": "open_cloze",
+      "title": "Open Cloze - Test 2",
+      "instruction": "For questions 1-8, read the text below and think of the word which best fits each gap. Use only one word in each gap.",
+      "text": "Social Media and Mental Health\n\nSocial media has become an integral part (1) ____ modern life, especially for young people. While it offers many benefits, such (2) ____ staying connected with friends and family, there are growing concerns about its impact on mental health.\n\nStudies have shown that spending too (3) ____ time on social media can lead to feelings of anxiety and depression. This is partly (4) ____ people tend to compare themselves to others online, often seeing only the highlights of other people's lives.\n\nHowever, social media itself is not necessarily the problem. It's (5) ____ about how we use it. Experts suggest that we should be mindful of our social media habits and take regular breaks. It's also important to remember that what we see online is (6) ____ always an accurate representation of reality.\n\nIf you find that social media is affecting your mood negatively, it (7) ____ be worth considering a digital detox. Even a short break can help you gain perspective and improve your overall well-being. The key is to find a balance that (8) ____ for you.",
+      "questions": [
+        {"number": 1, "answer": "of"},
+        {"number": 2, "answer": "as"},
+        {"number": 3, "answer": "much"},
+        {"number": 4, "answer": "because"},
+        {"number": 5, "answer": "more"},
+        {"number": 6, "answer": "not"},
+        {"number": 7, "answer": "might"},
+        {"number": 8, "answer": "works"}
+      ]
+    },
+    {
+      "id": 5,
+      "type": "word_formation",
+      "title": "Word Formation - Test 1",
+      "instruction": "For questions 1-8, read the text below. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
+      "questions": [
+        {"number": 1, "sentence": "The ____ of the internet has changed our lives dramatically.", "word": "INVENT", "answer": "invention"},
+        {"number": 2, "sentence": "She showed great ____ in solving the complex problem.", "word": "CREATE", "answer": "creativity"},
+        {"number": 3, "sentence": "The hotel offers ____ service to all its guests.", "word": "EXCEPTION", "answer": "exceptional"},
+        {"number": 4, "sentence": "His ____ to detail made him perfect for the job.", "word": "ATTEND", "answer": "attention"},
+        {"number": 5, "sentence": "The company has made several ____ in technology this year.", "word": "IMPROVE", "answer": "improvements"},
+        {"number": 6, "sentence": "She felt a sense of ____ after completing the marathon.", "word": "ACHIEVE", "answer": "achievement"},
+        {"number": 7, "sentence": "The ____ between the two products is minimal.", "word": "DIFFER", "answer": "difference"},
+        {"number": 8, "sentence": "He gave a very ____ presentation at the conference.", "word": "CONVINCE", "answer": "convincing"}
+      ]
+    },
+    {
+      "id": 6,
+      "type": "word_formation",
+      "title": "Word Formation - Test 2",
+      "instruction": "For questions 1-8, read the text below. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
+      "questions": [
+        {"number": 1, "sentence": "The ____ of the building took three years to complete.", "word": "CONSTRUCT", "answer": "construction"},
+        {"number": 2, "sentence": "She made an ____ discovery in her research.", "word": "AMAZE", "answer": "amazing"},
+        {"number": 3, "sentence": "The ____ of the environment is everyone's responsibility.", "word": "PROTECT", "answer": "protection"},
+        {"number": 4, "sentence": "His ____ to succeed was truly inspiring.", "word": "DETERMINE", "answer": "determination"},
+        {"number": 5, "sentence": "The museum has a ____ collection of ancient artifacts.", "word": "FASCINATE", "answer": "fascinating"},
+        {"number": 6, "sentence": "She showed great ____ during the difficult times.", "word": "STRONG", "answer": "strength"},
+        {"number": 7, "sentence": "The ____ of the new policy was announced yesterday.", "word": "INTRODUCE", "answer": "introduction"},
+        {"number": 8, "sentence": "He is known for his ____ in the field of science.", "word": "EXPERT", "answer": "expertise"}
+      ]
+    },
+    {
+      "id": 7,
+      "type": "key_word_transformation",
+      "title": "Key Word Transformations - Test 1",
+      "instruction": "For questions 1-6, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between two and five words, including the word given.",
+      "questions": [
+        {"number": 1, "sentence1": "I last saw him three years ago.", "keyword": "SEEN", "sentence2": "I ____ three years.", "answer": "haven't seen him for"},
+        {"number": 2, "sentence1": "It's possible that she will arrive late.", "keyword": "MAY", "sentence2": "She ____ late.", "answer": "may arrive"},
+        {"number": 3, "sentence1": "You should apologize to her.", "keyword": "BETTER", "sentence2": "You ____ to her.", "answer": "had better apologize"},
+        {"number": 4, "sentence1": "I regret not studying harder.", "keyword": "WISH", "sentence2": "I ____ harder.", "answer": "wish I had studied"},
+        {"number": 5, "sentence1": "Someone stole my bike yesterday.", "keyword": "WAS", "sentence2": "My bike ____ yesterday.", "answer": "was stolen"},
+        {"number": 6, "sentence1": "She asked me, 'Where do you live?'", "keyword": "ASKED", "sentence2": "She ____ lived.", "answer": "asked me where I"}
+      ]
+    },
+    {
+      "id": 8,
+      "type": "key_word_transformation",
+      "title": "Key Word Transformations - Test 2",
+      "instruction": "For questions 1-6, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between two and five words, including the word given.",
+      "questions": [
+        {"number": 1, "sentence1": "I started learning English five years ago.", "keyword": "BEEN", "sentence2": "I ____ five years.", "answer": "have been learning English for"},
+        {"number": 2, "sentence1": "It's necessary to book in advance.", "keyword": "MUST", "sentence2": "You ____ in advance.", "answer": "must book"},
+        {"number": 3, "sentence1": "Perhaps he forgot about the meeting.", "keyword": "MIGHT", "sentence2": "He ____ about the meeting.", "answer": "might have forgotten"},
+        {"number": 4, "sentence1": "I'm sorry I didn't call you.", "keyword": "WISH", "sentence2": "I ____ you.", "answer": "wish I had called"},
+        {"number": 5, "sentence1": "They are building a new hospital.", "keyword": "BEING", "sentence2": "A new hospital ____.", "answer": "is being built"},
+        {"number": 6, "sentence1": "He said, 'I will help you tomorrow.'", "keyword": "PROMISED", "sentence2": "He ____ the next day.", "answer": "promised to help me"}
+      ]
+    },
+    {
+      "id": 9,
+      "type": "word_formation",
+      "title": "Word Formation - Test 3",
+      "instruction": "For questions 1-8, read the text below. Use the word given in capitals at the end of some of the lines to form a word that fits in the gap in the same line.",
+      "questions": [
+        {"number": 1, "sentence": "The ____ of renewable energy is crucial for our future.", "word": "DEVELOP", "answer": "development"},
+        {"number": 2, "sentence": "She received ____ feedback on her performance.", "word": "POSITIVE", "answer": "positive"},
+        {"number": 3, "sentence": "The ____ between the two countries has improved.", "word": "RELATE", "answer": "relationship"},
+        {"number": 4, "sentence": "His ____ was evident in everything he did.", "word": "ENTHUSE", "answer": "enthusiasm"},
+        {"number": 5, "sentence": "The ____ of the project was delayed due to bad weather.", "word": "COMPLETE", "answer": "completion"},
+        {"number": 6, "sentence": "She made a ____ contribution to the team's success.", "word": "SIGNIFY", "answer": "significant"},
+        {"number": 7, "sentence": "The ____ of the new system was very smooth.", "word": "IMPLEMENT", "answer": "implementation"},
+        {"number": 8, "sentence": "He showed great ____ in his work.", "word": "PROFESSION", "answer": "professionalism"}
+      ]
+    },
+    {
+      "id": 10,
+      "type": "open_cloze",
+      "title": "Open Cloze - Test 3",
+      "instruction": "For questions 1-8, read the text below and think of the word which best fits each gap. Use only one word in each gap.",
+      "text": "The Benefits of Reading\n\nReading is one of (1) ____ most beneficial activities you can do for your mind. Not only does it expand your knowledge, but it also improves your vocabulary and communication skills. Many successful people attribute their achievements (2) ____ their love of reading.\n\nOne of the great things about reading is that you can do it anywhere and (3) ____ any time. Whether you prefer fiction or non-fiction, there's always something new to discover. Reading before bed is particularly beneficial (4) ____ it helps you relax and can improve the quality of your sleep.\n\nIf you're not (5) ____ the habit of reading regularly, start small. Even reading for just ten minutes a day can make a difference. You might be surprised (6) ____ how quickly you become absorbed in a good book. The key is to find topics or genres that genuinely interest you.\n\nIn today's digital age, (7) ____ are many ways to read. You can choose traditional books, e-books, or even audiobooks. The format doesn't matter as (8) ____ as you're reading regularly and enjoying it.",
+      "questions": [
+        {"number": 1, "answer": "the"},
+        {"number": 2, "answer": "to"},
+        {"number": 3, "answer": "at"},
+        {"number": 4, "answer": "because"},
+        {"number": 5, "answer": "in"},
+        {"number": 6, "answer": "at"},
+        {"number": 7, "answer": "there"},
+        {"number": 8, "answer": "long"}
+      ]
+    },
+    {
+      "id": 11,
+      "type": "multiple_choice_cloze",
+      "title": "Multiple-Choice Cloze - Test 3",
+      "instruction": "For questions 1-8, read the text below and decide which answer (A, B, C or D) best fits each gap.",
+      "text": "The Power of Positive Thinking\n\nPositive thinking is more than just a (1) ____ phrase – it can actually have a real impact on your life. Studies have shown that people who maintain a positive (2) ____ tend to be healthier and more successful than those who don't.\n\nThis doesn't mean you should ignore problems or pretend everything is perfect. Rather, it's about (3) ____ challenges as opportunities for growth. When you (4) ____ a setback, instead of dwelling on what went wrong, try to focus on what you can learn from the experience.\n\nDeveloping a positive mindset takes practice. One effective (5) ____ is to start each day by thinking of three things you're grateful for. This simple exercise can help (6) ____ your focus from what's lacking to what you already have.\n\nIt's also important to (7) ____ yourself with positive people. The attitudes of those around us can be contagious, so spending time with optimistic individuals can help (8) ____ your own positive outlook.",
+      "questions": [
+        {"number": 1, "options": ["A) catchy", "B) popular", "C) common", "D) usual"], "answer": "A) catchy"},
+        {"number": 2, "options": ["A) attitude", "B) opinion", "C) view", "D) belief"], "answer": "A) attitude"},
+        {"number": 3, "options": ["A) seeing", "B) watching", "C) looking", "D) viewing"], "answer": "A) seeing"},
+        {"number": 4, "options": ["A) face", "B) meet", "C) encounter", "D) confront"], "answer": "A) face"},
+        {"number": 5, "options": ["A) method", "B) way", "C) technique", "D) approach"], "answer": "C) technique"},
+        {"number": 6, "options": ["A) shift", "B) move", "C) change", "D) turn"], "answer": "A) shift"},
+        {"number": 7, "options": ["A) surround", "B) circle", "C) enclose", "D) wrap"], "answer": "A) surround"},
+        {"number": 8, "options": ["A) maintain", "B) keep", "C) hold", "D) preserve"], "answer": "A) maintain"}
+      ]
+    },
+    {
+      "id": 12,
+      "type": "key_word_transformation",
+      "title": "Key Word Transformations - Test 3",
+      "instruction": "For questions 1-6, complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between two and five words, including the word given.",
+      "questions": [
+        {"number": 1, "sentence1": "It's a pity I can't speak Spanish.", "keyword": "WISH", "sentence2": "I ____ Spanish.", "answer": "wish I could speak"},
+        {"number": 2, "sentence1": "You aren't allowed to park here.", "keyword": "MUSTN'T", "sentence2": "You ____ here.", "answer": "mustn't park"},
+        {"number": 3, "sentence1": "She probably missed the bus.", "keyword": "HAVE", "sentence2": "She ____ the bus.", "answer": "must have missed"},
+        {"number": 4, "sentence1": "They built this house in 1920.", "keyword": "WAS", "sentence2": "This house ____ 1920.", "answer": "was built in"},
+        {"number": 5, "sentence1": "I haven't been to the cinema for months.", "keyword": "LAST", "sentence2": "The ____ months ago.", "answer": "last time I went was"},
+        {"number": 6, "sentence1": "She asked, 'Can you help me?'", "keyword": "IF", "sentence2": "She asked ____ help her.", "answer": "if I could"}
+      ]
+    }
+  ]
+}

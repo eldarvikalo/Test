@@ -8,6 +8,7 @@ import grammarConditionals from './data/grammar-conditionals.json';
 import grammarPassive from './data/grammar-passive.json';
 import grammarReportedSpeech from './data/grammar-reported-speech.json';
 import grammarMixed from './data/grammar-mixed.json';
+import useOfEnglish from './data/use-of-english.json';
 
 function App() {
   const [currentPage, setCurrentPage] = useState('menu'); // 'menu', 'phrasal-verbs', 'writing'
@@ -48,6 +49,10 @@ function App() {
     } else if (typeof taskId === 'string' && taskId.startsWith('grammar-mixed-')) {
       const exerciseId = parseInt(taskId.replace('grammar-mixed-', ''));
       task = grammarMixed.exercises.find(e => e.id === exerciseId);
+      task.isWriting = true;
+    } else if (typeof taskId === 'string' && taskId.startsWith('use-of-english-')) {
+      const exerciseId = parseInt(taskId.replace('use-of-english-', ''));
+      task = useOfEnglish.exercises.find(e => e.id === exerciseId);
       task.isWriting = true;
     } else {
       task = quizData.tasks.find(t => t.id === taskId);
@@ -126,6 +131,101 @@ function App() {
 
   const renderQuestion = () => {
     const question = currentTask.questions[currentQuestion];
+
+    // Use of English - Multiple Choice Cloze
+    if (currentTask.type === 'multiple_choice_cloze') {
+      return (
+        <div className="question-container">
+          <p className="instruction" style={{fontStyle: 'italic', marginBottom: '20px'}}>{currentTask.instruction}</p>
+          <div className="text-passage" style={{whiteSpace: 'pre-line', marginBottom: '30px', lineHeight: '1.8'}}>
+            {currentTask.text}
+          </div>
+          <div className="question" style={{marginBottom: '15px'}}>
+            <strong>Question {question.number}:</strong>
+          </div>
+          <div className="options">
+            {question.options.map((option, index) => (
+              <label key={index} className="option">
+                <input
+                  type="radio"
+                  name="answer"
+                  value={option}
+                  checked={userAnswer === option}
+                  onChange={(e) => setUserAnswer(e.target.value)}
+                />
+                {option}
+              </label>
+            ))}
+          </div>
+        </div>
+      );
+    }
+
+    // Use of English - Open Cloze
+    if (currentTask.type === 'open_cloze') {
+      return (
+        <div className="question-container">
+          <p className="instruction" style={{fontStyle: 'italic', marginBottom: '20px'}}>{currentTask.instruction}</p>
+          <div className="text-passage" style={{whiteSpace: 'pre-line', marginBottom: '30px', lineHeight: '1.8'}}>
+            {currentTask.text}
+          </div>
+          <div className="question" style={{marginBottom: '15px'}}>
+            <strong>Question {question.number}:</strong> Fill in gap {question.number}
+          </div>
+          <input
+            type="text"
+            value={userAnswer}
+            onChange={(e) => setUserAnswer(e.target.value)}
+            placeholder="Enter one word"
+            className="text-input"
+          />
+        </div>
+      );
+    }
+
+    // Use of English - Word Formation
+    if (currentTask.type === 'word_formation') {
+      return (
+        <div className="question-container">
+          <p className="instruction" style={{fontStyle: 'italic', marginBottom: '20px'}}>{currentTask.instruction}</p>
+          <div className="question" style={{marginBottom: '15px'}}>
+            <strong>Question {question.number}:</strong>
+          </div>
+          <p className="question">{question.sentence}</p>
+          <p style={{marginTop: '10px', color: '#666'}}><strong>Word to use:</strong> {question.word}</p>
+          <input
+            type="text"
+            value={userAnswer}
+            onChange={(e) => setUserAnswer(e.target.value)}
+            placeholder="Enter the correct form"
+            className="text-input"
+          />
+        </div>
+      );
+    }
+
+    // Use of English - Key Word Transformation
+    if (currentTask.type === 'key_word_transformation') {
+      return (
+        <div className="question-container">
+          <p className="instruction" style={{fontStyle: 'italic', marginBottom: '20px'}}>{currentTask.instruction}</p>
+          <div className="question" style={{marginBottom: '15px'}}>
+            <strong>Question {question.number}:</strong>
+          </div>
+          <p className="question">{question.sentence1}</p>
+          <p style={{marginTop: '15px', marginBottom: '15px'}}><strong>Key word:</strong> <span style={{color: '#667eea', fontSize: '1.2em'}}>{question.keyword}</span></p>
+          <p className="question">{question.sentence2}</p>
+          <input
+            type="text"
+            value={userAnswer}
+            onChange={(e) => setUserAnswer(e.target.value)}
+            placeholder="Complete the sentence (2-5 words)"
+            className="text-input"
+            style={{marginTop: '15px'}}
+          />
+        </div>
+      );
+    }
 
     if (currentTask.isWriting) {
       if (question.options) {
@@ -336,6 +436,14 @@ function App() {
               <br />
               <small>B2 Essential Grammar</small>
             </button>
+            <button
+              onClick={() => setCurrentPage('use-of-english')}
+              className="category-button"
+            >
+              <strong>Use of English</strong>
+              <br />
+              <small>Cambridge B2 First</small>
+            </button>
           </div>
         </header>
       </div>
@@ -477,6 +585,34 @@ function App() {
     );
   }
 
+  // Use of English Page
+  if (!currentTask && currentPage === 'use-of-english') {
+    return (
+      <div className="App">
+        <header className="App-header">
+          <button onClick={() => setCurrentPage('menu')} className="back-button">
+            ← Back to Menu
+          </button>
+          <h1>Use of English - B2 First</h1>
+          <p>Cambridge B2 First Use of English practice tests</p>
+          <div className="task-grid">
+            {useOfEnglish.exercises.map((exercise) => (
+              <button
+                key={`use-of-english-${exercise.id}`}
+                onClick={() => selectTask(`use-of-english-${exercise.id}`)}
+                className="task-button"
+              >
+                <strong>Test {exercise.id}</strong>
+                <br />
+                {exercise.title}
+              </button>
+            ))}
+          </div>
+        </header>
+      </div>
+    );
+  }
+
   // Writing Exercises Page
   if (!currentTask && currentPage === 'writing') {
     return (
@@ -510,7 +646,7 @@ function App() {
       <header className="App-header">
         <div className="quiz-header">
           <button onClick={() => setCurrentTask(null)} className="back-button">
-            ← Back to {currentPage === 'phrasal-verbs' ? 'Phrasal Verbs' : currentPage === 'writing' ? 'Writing Exercises' : 'Grammar'}
+            ← Back to {currentPage === 'phrasal-verbs' ? 'Phrasal Verbs' : currentPage === 'writing' ? 'Writing Exercises' : currentPage === 'use-of-english' ? 'Use of English' : 'Grammar'}
           </button>
           <h2>Task {currentTask.id}: {currentTask.title}</h2>
           <div className="progress">
